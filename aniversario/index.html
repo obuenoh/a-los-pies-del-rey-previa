@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>APR 28 · Aniversario, del 4 al 6 de diciembre</title>
+<meta name="description" content="Aniversario de A los Pies del Rey: taller de evangelización, reuniones de aniversario y salida de evangelización, del 4 al 6 de diciembre en Murcia.">
+<meta property="og:title" content="APR 28 · Aniversario">
+<meta property="og:description" content="Del 4 al 6 de diciembre. Apúntate al taller y a la salida de evangelización.">
+<meta property="og:image" content="https://obuenoh.github.io/a-los-pies-del-rey-previa/aniversario/img/rollos-apr28.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Kalnia:wght@200..400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/rollos-apr28.jpg">
+<script>
+  // Oculta lo que se va a escribir y desenrollar antes del primer pintado. Si las librerías no cargan, se muestra todo.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('intro');
+    setTimeout(() => { if (!window.gsap) document.documentElement.classList.remove('intro'); }, 3500);
+  }
+</script>
+<style>
+:root{
+  --blanco:#FFFFFF; --tinta:#1B130F; --pergamino:#ECC198; --arena:#C4956A; --kraft:#82684F; --tierra:#421F09; --barro:#AE662B;
+  --mono:'Cutive Mono', ui-monospace, Menlo, monospace;
+  --serif:'Kalnia', Georgia, serif;
+  --m:clamp(20px,3.4vw,52px);
+  --grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--blanco);color:var(--tinta);font:400 17px/1.6 var(--mono);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+img{display:block;max-width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--barro);outline-offset:4px}
+
+/* ── La marca APR28: letras abiertas entre dos filetes, como en los carteles ── */
+.apr{display:inline-block;letter-spacing:.55em;padding:1px 0 1px .55em;border-block:1px solid currentColor;line-height:1.15;white-space:nowrap}
+
+/* ── Hojas del libro ── */
+.hoja{position:relative;min-height:100svh;padding:var(--m);overflow:hidden;background:var(--fondo,var(--blanco));color:var(--txt,var(--tinta))}
+.hoja::after{content:"";position:absolute;inset:0;background-image:var(--grano);mix-blend-mode:multiply;pointer-events:none}
+/* El canto del libro: las páginas que quedan por pasar, a la derecha */
+.hoja::before{content:"";position:absolute;top:0;bottom:0;right:0;width:var(--canto,0px);background:repeating-linear-gradient(90deg,rgba(27,19,15,.2) 0 1px,transparent 1px 3px),linear-gradient(90deg,rgba(27,19,15,.12),transparent);pointer-events:none;z-index:1}
+.sombra,.brillo{position:absolute;inset:0;pointer-events:none;opacity:0;z-index:3}
+.sombra{background:linear-gradient(90deg,rgba(27,19,15,.42),rgba(27,19,15,.12) 55%,rgba(27,19,15,.04))}
+.brillo{background:linear-gradient(90deg,rgba(27,19,15,.3),rgba(27,19,15,.06) 55%,rgba(255,255,255,.18))}
+
+.cabeza,.pie{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:14px;line-height:1.3}
+
+/* Portada: la composición de los carteles APR 28 */
+.portada{display:grid;grid-template-columns:1fr auto 1fr;grid-template-rows:auto 1fr auto;column-gap:var(--m);font-size:clamp(16px,1.55vw,24px);line-height:1.08}
+.portada .tl{grid-area:1/1}
+.portada .tr{grid-area:1/3;justify-self:end;font-size:.8em}
+.portada .mr{grid-area:2/3;align-self:center;justify-self:end;text-align:right}
+.portada .bl{grid-area:3/1;align-self:end}
+.portada .br{grid-area:3/3;align-self:end;justify-self:end;text-align:right}
+.rollos{grid-area:1/2/4/3;align-self:end;height:min(86svh,880px);width:auto;margin-bottom:calc(var(--m) * -1);mix-blend-mode:multiply;position:relative;z-index:0}
+.desliza{position:absolute;left:50%;bottom:calc(var(--m) * .8);transform:translateX(-50%);font-size:13px;white-space:nowrap;z-index:2;display:flex;align-items:center;gap:10px}
+.desliza i{display:block;width:34px;height:1px;background:currentColor;transform-origin:left;animation:hojea 2.4s ease-in-out infinite}
+@keyframes hojea{0%{transform:scaleX(0)}55%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+.portada [data-tipo],.portada .tr{position:relative;z-index:2}
+
+/* Días */
+.dia{display:grid;grid-template-rows:auto 1fr auto}
+.dia .cuerpo{position:relative;display:grid;grid-template-columns:5fr 6fr;gap:var(--m);align-items:end;padding-block:clamp(18px,4svh,44px)}
+.lamina{align-self:stretch;min-height:38svh;background:url(img/rollos-apr28.jpg) var(--pos,50% 50%)/var(--tam,cover) no-repeat;mix-blend-mode:multiply}
+.dia-n{font:400 clamp(46px,7.2vw,116px)/.92 var(--mono);text-transform:uppercase;letter-spacing:-.03em;margin-bottom:clamp(18px,3svh,34px)}
+.evento{display:grid;grid-template-columns:7ch 1fr;gap:6px 24px;padding:18px 0 20px;border-top:1px solid color-mix(in srgb,currentColor 40%,transparent)}
+.evento:last-of-type{border-bottom:1px solid color-mix(in srgb,currentColor 40%,transparent)}
+.hora{font-size:18px;padding-top:.35em}
+.evento h3{font:300 clamp(28px,2.9vw,46px)/1.04 var(--serif);letter-spacing:-.01em}
+.quien{font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-top:10px}
+.boton{display:inline-flex;align-items:center;min-height:48px;margin-top:22px;padding:12px 22px;border:1px solid currentColor;font:400 16px/1.2 var(--mono);text-decoration:none;background:none;color:inherit;cursor:pointer;transition:background-color .25s,color .25s}
+.boton:hover{background:var(--txt,var(--tinta));color:var(--fondo,var(--blanco))}
+.boton:active{transform:translateY(1px)}
+
+/* Libro en marcha: las hojas se apilan y se pasan con el scroll */
+.libro.activo{height:calc(100svh + var(--giros) * 115svh)}
+.libro.activo .escena{position:sticky;top:0;height:100svh;overflow:hidden;perspective:300vw;perspective-origin:0 50%}
+.libro.activo .hoja{position:absolute;inset:0;min-height:0;transform-origin:0 50%;backface-visibility:hidden;-webkit-backface-visibility:hidden;will-change:transform}
+
+/* Intro: estado inicial antes de que entre la animación */
+.intro [data-tipo],.intro .rollos,.intro .desliza{visibility:hidden}
+
+/* ── Inscripción ── */
+.inscripcion{position:relative;padding:clamp(72px,14svh,150px) var(--m) clamp(64px,12svh,130px);background:var(--blanco)}
+.inscripcion::after{content:"";position:absolute;inset:0;background-image:var(--grano);mix-blend-mode:multiply;pointer-events:none}
+.inscripcion .marco{position:relative;z-index:1;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:4fr 6fr;gap:clamp(32px,6vw,96px)}
+.inscripcion h2{font:200 clamp(44px,5.6vw,92px)/.98 var(--serif);letter-spacing:-.02em}
+.inscripcion .intro-f{margin-top:24px;max-width:36ch}
+form{display:grid;gap:30px}
+.campo{display:grid;gap:8px}
+.campo label,.grupo legend{font-size:14px}
+.campo input{font:400 19px/1.3 var(--mono);color:var(--tinta);background:transparent;border:0;border-bottom:1px solid var(--tinta);border-radius:0;padding:10px 0;width:100%;-webkit-appearance:none;appearance:none}
+.campo input:focus{outline:none;border-bottom:2px solid var(--barro);padding-bottom:9px}
+.campo input:focus-visible{outline:none}
+.opcional{color:var(--kraft)}
+.grupo{border:0;display:grid;gap:12px}
+.grupo legend{margin-bottom:12px}
+.marca{position:relative;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;cursor:pointer;font-size:17px;line-height:1.45}
+.marca input{position:absolute;opacity:0;width:1px;height:1px}
+.marca .caja{font-size:19px;line-height:1.3;white-space:pre}
+.marca .caja::before{content:"[ ]"}
+.marca input:checked + .caja::before{content:"[x]"}
+.marca input:focus-visible + .caja{outline:2px solid var(--barro);outline-offset:3px}
+.marca small{display:block;font-size:14px;color:var(--kraft)}
+.error{font-size:14px;color:#9A3B12;min-height:0}
+.error:empty{display:none}
+.legal{font-size:14px;color:var(--kraft)}
+.legal summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;width:max-content;max-width:100%}
+.legal p{margin-top:10px;max-width:60ch}
+.trampa{position:absolute;left:-9999px}
+.enviar{justify-self:start;margin-top:0;background:var(--tinta);color:var(--blanco);border-color:var(--tinta)}
+.enviar:hover{background:var(--tierra);border-color:var(--tierra);color:var(--blanco)}
+.enviar[disabled]{opacity:.6;cursor:progress}
+.estado{font-size:16px}
+.hecho h3{font:300 clamp(34px,3.6vw,56px)/1.05 var(--serif)}
+.hecho p{margin-top:16px;max-width:44ch}
+
+/* ── Lunes y martes ── */
+.sigue{position:relative;background:var(--tierra);color:var(--pergamino);padding:clamp(64px,12svh,130px) var(--m)}
+.sigue::after{content:"";position:absolute;inset:0;background-image:var(--grano);opacity:.6;pointer-events:none}
+.sigue .marco{position:relative;z-index:1;max-width:1180px;margin:0 auto}
+.sigue h2{font:200 clamp(40px,5vw,80px)/1 var(--serif);max-width:16ch}
+.sigue .filas{margin-top:clamp(32px,6svh,64px)}
+.sigue .evento{grid-template-columns:minmax(10ch,1.2fr) 7ch 3fr;align-items:baseline}
+.sigue .dia-c{font:400 clamp(26px,2.6vw,40px)/1 var(--mono);text-transform:uppercase;letter-spacing:-.02em}
+.sigue .boton:hover{background:var(--pergamino);color:var(--tierra)}
+
+/* ── Pie ── */
+.pie-web{background:var(--blanco);padding:clamp(48px,8svh,80px) var(--m) calc(var(--m) + env(safe-area-inset-bottom));font-size:15px}
+.pie-web .marco{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:auto 1fr auto;gap:24px 48px;align-items:end}
+.pie-web svg{width:64px;color:var(--tinta)}
+.pie-web address{font-style:normal;line-height:1.5}
+.pie-web nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.pie-web nav a{text-underline-offset:3px}
+.pie-web .cierre{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--tinta) 25%,transparent);font-size:13px;color:var(--kraft)}
+
+/* ── Móvil ── */
+@media (max-width:820px){
+  .portada{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto auto;row-gap:18px}
+  .portada .tl{grid-area:1/1}
+  .portada .tr{grid-area:1/2}
+  .rollos{grid-area:2/1/3/3;justify-self:center;align-self:center;height:auto;width:min(84vw,46svh);max-height:52svh;object-fit:contain;margin-bottom:0}
+  .portada .mr{grid-area:3/2}
+  .portada .bl{grid-area:4/1}
+  .portada .br{grid-area:4/2}
+  .portada .desliza{grid-area:2/1/3/3;align-self:end;justify-self:center;position:relative;left:auto;bottom:auto;transform:none;font-size:12px;gap:8px}
+  .desliza i{width:22px}
+  .dia .cuerpo{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:20px;padding-block:18px}
+  .lamina{min-height:0}
+  .evento{grid-template-columns:6ch 1fr;gap:4px 16px;padding:14px 0 16px}
+  .hora{font-size:16px}
+  .inscripcion .marco{grid-template-columns:1fr}
+  .sigue .evento{grid-template-columns:1fr 6ch;row-gap:6px}
+  .sigue .evento .que{grid-column:1/-1}
+  .pie-web .marco{grid-template-columns:1fr}
+  .pie-web .cierre{flex-direction:column}
+}
+@media (max-width:820px) and (max-height:700px){
+  .dia-n{font-size:40px}
+  .evento h3{font-size:26px}
+}
+@media (prefers-reduced-motion:reduce){.desliza i{animation:none;transform:none}}
+</style>
+</head>
+<body>
+
+<main>
+  <div class="libro">
+    <div class="escena">
+
+      <section class="hoja portada" aria-labelledby="titulo" style="--canto:14px">
+        <h1 class="sr" id="titulo">Aniversario APR 28 de A los Pies del Rey, del 4 al 6 de diciembre</h1>
+        <p class="tl" data-tipo>28 Años de<br>Ministerio</p>
+        <p class="tr"><span class="apr">APR28</span></p>
+        <p class="mr" data-tipo>28 capítulos<br>de Hechos</p>
+        <p class="bl" data-tipo>Comenzamos<br>Hechos 29</p>
+        <p class="br" data-tipo>Del 4 al 6<br>de diciembre</p>
+        <img class="rollos" src="img/rollos-apr28.jpg" width="1570" height="1800" alt="El número 28 formado con rollos de papel kraft, imagen de la campaña APR 28">
+        <p class="desliza" aria-hidden="true"><i></i>Desliza para pasar página</p>
+      </section>
+
+      <section class="hoja dia" id="viernes" aria-labelledby="d-viernes" style="--fondo:var(--pergamino);--txt:var(--tierra);--canto:10px">
+        <header class="cabeza"><span class="apr">APR28</span><span>Del 4 al 6 de diciembre</span></header>
+        <div class="cuerpo">
+          <div class="lamina" style="--pos:18% 6%;--tam:auto 230%" aria-hidden="true"></div>
+          <div class="texto">
+            <h2 class="dia-n" id="d-viernes">Viernes 4</h2>
+            <div class="evento">
+              <p class="hora">20:00h</p>
+              <div><h3>Taller de evangelización</h3><p class="quien">Jacob Bock</p></div>
+            </div>
+            <a class="boton" href="#inscripcion" data-actividad="taller">Apúntate al taller</a>
+          </div>
+        </div>
+        <footer class="pie"><span>Comenzamos Hechos 29</span><span>1</span></footer>
+      </section>
+
+      <section class="hoja dia" id="sabado" aria-labelledby="d-sabado" style="--fondo:var(--arena);--txt:var(--tierra);--canto:6px">
+        <header class="cabeza"><span class="apr">APR28</span><span>Del 4 al 6 de diciembre</span></header>
+        <div class="cuerpo">
+          <div class="lamina" style="--pos:2% 62%;--tam:auto 260%" aria-hidden="true"></div>
+          <div class="texto">
+            <h2 class="dia-n" id="d-sabado">Sábado 5</h2>
+            <div class="evento">
+              <p class="hora">19:00h</p>
+              <div><h3>1ª Reunión de Aniversario</h3><p class="quien">Jacob Bock</p></div>
+            </div>
+            <a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20de%20la%20Libertad%20166%2C%2030007%20Casillas%2C%20Murcia" target="_blank" rel="noopener">Cómo llegar</a>
+          </div>
+        </div>
+        <footer class="pie"><span>Comenzamos Hechos 29</span><span>2</span></footer>
+      </section>
+
+      <section class="hoja dia" id="domingo" aria-labelledby="d-domingo" style="--fondo:var(--kraft);--txt:#FFFFFF;--canto:3px">
+        <header class="cabeza"><span class="apr">APR28</span><span>Del 4 al 6 de diciembre</span></header>
+        <div class="cuerpo">
+          <div class="lamina" style="--pos:96% 18%;--tam:auto 210%" aria-hidden="true"></div>
+          <div class="texto">
+            <h2 class="dia-n" id="d-domingo">Domingo 6</h2>
+            <div class="evento">
+              <p class="hora">11:00h</p>
+              <div><h3>2ª Reunión de Aniversario</h3><p class="quien">Itiel Arroyo</p></div>
+            </div>
+            <div class="evento">
+              <p class="hora">15:00h</p>
+              <div><h3>Salida de evangelización por Murcia</h3><p class="quien">Jacob Bock</p></div>
+            </div>
+            <a class="boton" href="#inscripcion" data-actividad="salida">Apúntate a la salida</a>
+          </div>
+        </div>
+        <footer class="pie"><span>Comenzamos Hechos 29</span><span>3</span></footer>
+      </section>
+
+    </div>
+  </div>
+
+  <section class="inscripcion" id="inscripcion" aria-labelledby="t-inscripcion">
+    <div class="marco">
+      <div>
+        <h2 id="t-inscripcion">Hoja de inscripción</h2>
+        <p class="intro-f">Para el taller del viernes y la salida del domingo necesitamos saber quién viene. Te lleva un minuto.</p>
+      </div>
+      <div class="zona-form">
+        <form id="formulario" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre y apellidos</label>
+            <input id="nombre" name="nombre" autocomplete="name" required aria-describedby="e-nombre">
+            <p class="error" id="e-nombre" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono (WhatsApp)</label>
+            <input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-telefono">
+            <p class="error" id="e-telefono" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico <span class="opcional">(opcional)</span></label>
+            <input id="correo" name="correo" type="email" autocomplete="email" aria-describedby="e-correo">
+            <p class="error" id="e-correo" aria-live="polite"></p>
+          </div>
+          <fieldset class="grupo" aria-describedby="e-actividad">
+            <legend>Me apunto a</legend>
+            <label class="marca"><input type="checkbox" name="taller" value="si"><span class="caja" aria-hidden="true"></span><span>Taller de evangelización<small>Viernes 4, 20:00h, con Jacob Bock</small></span></label>
+            <label class="marca"><input type="checkbox" name="salida" value="si"><span class="caja" aria-hidden="true"></span><span>Salida de evangelización por Murcia<small>Domingo 6, 15:00h, con Jacob Bock</small></span></label>
+            <p class="error" id="e-actividad" aria-live="polite"></p>
+          </fieldset>
+          <div class="grupo">
+            <label class="marca"><input type="checkbox" name="consentimiento" value="si" aria-describedby="e-consentimiento"><span class="caja" aria-hidden="true"></span><span>Acepto que A los Pies del Rey use estos datos solo para organizar estas actividades.</span></label>
+            <p class="error" id="e-consentimiento" aria-live="polite"></p>
+            <details class="legal">
+              <summary>Cómo tratamos tus datos</summary>
+              <p>Responsable: Iglesia A los Pies del Rey, Avenida de la Libertad, 166, 30007 Casillas (Murcia). Usamos tu nombre, teléfono y correo solo para organizar el taller y la salida de evangelización del aniversario. No los compartimos con nadie y los borramos cuando termina el aniversario. Puedes pedir que los borremos antes escribiendo a iglesiaalospiesdelrey@gmail.com.</p>
+            </details>
+          </div>
+          <label class="trampa" aria-hidden="true">No rellenes este campo <input name="web" tabindex="-1" autocomplete="off"></label>
+          <button class="boton enviar" type="submit">Enviar inscripción</button>
+          <p class="estado" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sigue" aria-labelledby="t-sigue">
+    <div class="marco">
+      <h2 id="t-sigue">El aniversario sigue el lunes y el martes.</h2>
+      <div class="filas">
+        <div class="evento">
+          <p class="dia-c">Lunes 7</p>
+          <p class="hora">20:00h</p>
+          <div class="que"><h3>Noche Juvenil</h3><p class="quien">Itiel Arroyo y Enoc Parra</p></div>
+        </div>
+        <div class="evento">
+          <p class="dia-c">Martes 8</p>
+          <p class="hora">11:00h</p>
+          <div class="que"><h3>3ª Reunión de Aniversario</h3><p class="quien">Itiel Arroyo</p></div>
+        </div>
+      </div>
+      <a class="boton" id="enlace-lunes-martes" href="https://www.instagram.com/alospiesdelrey_murcia/" target="_blank" rel="noopener">Ver lunes y martes</a>
+    </div>
+  </section>
+</main>
+
+<footer class="pie-web">
+  <div class="marco">
+    <svg viewBox="0 9 32 17.4" fill="none" stroke="currentColor" stroke-width="1.05" aria-hidden="true"><path d="M0,22.6 L10,12.75 L15.1,17.9 M5.75,17 L10,14.95 L15.1,17.9 M11.25,14 L15.5,9.75 L23.6,17.9 M11.1,13.85 L15.5,12.6 L20.2,14.45 M10.4,22.6 L16.8,16.2 L23.2,22.6 M5.3,22.6 L10.7,17.2 L13.25,19.75 M21.05,20.45 L25.4,16.1 L31.9,22.6"/></svg>
+    <address>A los Pies del Rey<br>Avenida de la Libertad, 166<br>30007 Casillas, Murcia</address>
+    <nav aria-label="Contacto">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20de%20la%20Libertad%20166%2C%2030007%20Casillas%2C%20Murcia" target="_blank" rel="noopener">Cómo llegar</a>
+      <a href="https://wa.me/34676330274" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/alospiesdelrey_murcia/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <p class="cierre"><span>28 años de ministerio, 28 capítulos de Hechos.</span><span>Comenzamos Hechos 29.</span></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+/* Dirección del Apps Script que guarda las inscripciones en una hoja de Google.
+   Mientras esté vacía, el formulario funciona en modo prueba y no envía nada. */
+const ENDPOINT = '';
+
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const form = document.getElementById('formulario');
+let irA = (destino) => document.querySelector(destino)?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+
+/* ── Botones "Apúntate": marcan la actividad y bajan a la hoja ── */
+document.querySelectorAll('[data-actividad]').forEach(b => b.addEventListener('click', e => {
+  e.preventDefault();
+  form.elements[b.dataset.actividad].checked = true;
+  irA('#inscripcion');
+  setTimeout(() => document.getElementById('nombre').focus({ preventScroll: true }), quieto ? 0 : 1400);
+}));
+
+/* ── Formulario ── */
+const msj = {
+  nombre: 'Escribe tu nombre y apellidos.',
+  telefono: 'Escribe un teléfono de al menos 9 cifras.',
+  correo: 'Revisa el correo: falta algo, como la @.',
+  actividad: 'Marca el taller, la salida o las dos.',
+  consentimiento: 'Necesitamos tu permiso para guardar estos datos.'
+};
+function revisar() {
+  const f = form.elements, fallos = {};
+  if (f.nombre.value.trim().length < 3) fallos.nombre = msj.nombre;
+  if (f.telefono.value.replace(/\D/g, '').length < 9) fallos.telefono = msj.telefono;
+  if (f.correo.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.correo.value.trim())) fallos.correo = msj.correo;
+  if (!f.taller.checked && !f.salida.checked) fallos.actividad = msj.actividad;
+  if (!f.consentimiento.checked) fallos.consentimiento = msj.consentimiento;
+  ['nombre', 'telefono', 'correo', 'actividad', 'consentimiento'].forEach(k => {
+    document.getElementById('e-' + k).textContent = fallos[k] || '';
+    const campo = f[k === 'actividad' ? 'taller' : k];
+    if (campo) campo.setAttribute('aria-invalid', fallos[k] ? 'true' : 'false');
+  });
+  return fallos;
+}
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const estado = form.querySelector('.estado');
+  estado.textContent = '';
+  const fallos = revisar();
+  const primero = Object.keys(fallos)[0];
+  if (primero) { form.elements[primero === 'actividad' ? 'taller' : primero].focus(); return; }
+  if (form.elements.web.value) return;
+  const f = form.elements;
+  const datos = {
+    nombre: f.nombre.value.trim(), telefono: f.telefono.value.trim(), correo: f.correo.value.trim(),
+    taller: f.taller.checked ? 'si' : '', salida: f.salida.checked ? 'si' : '', consentimiento: 'si'
+  };
+  const boton = form.querySelector('.enviar');
+  if (!ENDPOINT) { estado.textContent = 'Formulario de prueba: todavía no envía los datos.'; return; }
+  boton.disabled = true; boton.textContent = 'Enviando…';
+  try {
+    await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(datos) });
+    const actividades = [datos.taller && 'el taller del viernes', datos.salida && 'la salida del domingo'].filter(Boolean).join(' y ');
+    form.parentElement.innerHTML = `<div class="hecho" tabindex="-1"><h3>Inscripción enviada.</h3><p>Te hemos apuntado a ${actividades}. Nos vemos en A los Pies del Rey.</p></div>`;
+    document.querySelector('.hecho').focus();
+  } catch {
+    boton.disabled = false; boton.textContent = 'Enviar inscripción';
+    estado.textContent = 'No se ha podido enviar. Revisa la conexión y vuelve a intentarlo.';
+  }
+});
+
+/* ── El libro ── */
+if (!quieto && window.gsap && window.ScrollTrigger && window.Lenis) {
+  gsap.registerPlugin(ScrollTrigger);
+  const lenis = new Lenis({ lerp: .085 });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+  irA = (destino) => lenis.scrollTo(destino, { duration: 1.6 });
+
+  const libro = document.querySelector('.libro');
+  const hojas = [...libro.querySelectorAll('.hoja')];
+  libro.style.setProperty('--giros', hojas.length - 1);
+  libro.classList.add('activo');
+  hojas.forEach((h, i) => {
+    h.style.zIndex = hojas.length - i;
+    h.insertAdjacentHTML('beforeend', '<i class="sombra"></i><i class="brillo"></i>');
+  });
+
+  // Cada página espera un momento y luego se pasa, girando sobre el lomo (borde izquierdo)
+  const PASO = 1.3, ESPERA = .3;
+  const libroTL = gsap.timeline({
+    defaults: { ease: 'none' },
+    scrollTrigger: { trigger: libro, start: 'top top', end: 'bottom bottom', scrub: .7 }
+  });
+  hojas.slice(0, -1).forEach((h, i) => {
+    const t = i * PASO + ESPERA;
+    libroTL
+      .to(h, { rotationY: -118, duration: 1, ease: 'power2.in' }, t)
+      .to(h.querySelector('.brillo'), { opacity: 1, duration: 1, ease: 'power1.in' }, t)
+      .fromTo(hojas[i + 1].querySelector('.sombra'), { opacity: 1 }, { opacity: 0, duration: 1, ease: 'power1.in' }, t)
+      .set(h, { visibility: 'hidden' }, t + 1);
+  });
+  libroTL.to({}, { duration: ESPERA });
+
+  // Con teclado: si el foco entra en una página tapada, el libro se abre por esa página
+  hojas.forEach((h, i) => h.addEventListener('focusin', () => {
+    const st = libroTL.scrollTrigger;
+    const y = st.start + (st.end - st.start) * (i * PASO) / libroTL.duration();
+    if (Math.abs(window.scrollY - y) > 4) lenis.scrollTo(y, { immediate: true });
+  }));
+
+  document.querySelectorAll('a[href^="#"]:not([data-actividad])').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); irA(a.getAttribute('href'));
+  }));
+
+  // Intro de la portada: el papel se desenrolla y la máquina de escribir rellena las esquinas
+  const partir = el => {
+    const sr = document.createElement('span'); sr.className = 'sr'; sr.textContent = el.innerText.replace(/\n/g, ' ');
+    const visible = document.createElement('span'); visible.setAttribute('aria-hidden', 'true');
+    el.childNodes.forEach(n => {
+      if (n.nodeType === 3) [...n.textContent].forEach(ch => { const s = document.createElement('span'); s.className = 'c'; s.textContent = ch; visible.append(s); });
+      else visible.append(n.cloneNode(true));
+    });
+    el.replaceChildren(sr, visible);
+    return visible.querySelectorAll('.c');
+  };
+  const tipos = [...document.querySelectorAll('[data-tipo]')].map(partir);
+  const todas = tipos.flatMap(t => [...t]);
+  gsap.set(todas, { opacity: 0 });
+  gsap.set('.rollos', { clipPath: 'inset(0% 100% 0% 0%)' });
+  gsap.set('.desliza', { opacity: 0 });
+  document.documentElement.classList.remove('intro');
+
+  const intro = gsap.timeline({ delay: .25 });
+  intro.to('.rollos', { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.9, ease: 'power3.inOut' }, 0)
+       .from('.rollos', { scale: 1.06, transformOrigin: '0% 60%', duration: 2.6, ease: 'power2.out' }, 0);
+  tipos.forEach((chars, k) => intro.to(chars, { opacity: 1, duration: .01, stagger: .045 }, .6 + k * .42));
+  intro.to('.desliza', { opacity: 1, duration: .8 }, '-=.2');
+} else {
+  document.documentElement.classList.remove('intro');
+}
+</script>
+</body>
+</html>
