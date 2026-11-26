@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Aniversario 28 · Siempre, una nueva historia</title>
-<meta name="description" content="Aniversario 28 de A los Pies del Rey en Murcia-Casillas, del 4 al 8 de diciembre: programa del viernes al domingo, Noche Juvenil del lunes e inscripción al taller y a la salida de evangelización.">
+<meta name="description" content="Aniversario 28 de A los Pies del Rey Murcia-Casillas, del 4 al 8 de diciembre: apertura del viernes al domingo, Noche Juvenil del lunes 7 con Itiel Arroyo y Enoc Parra, y el martes 8 por revelar.">
 <meta property="og:title" content="Aniversario 28 · Siempre, una nueva historia">
-<meta property="og:description" content="Del 4 al 8 de diciembre en A los Pies del Rey, Murcia-Casillas. Mira el programa y apúntate.">
+<meta property="og:description" content="Del 4 al 8 de diciembre en A los Pies del Rey Murcia-Casillas. Lunes 7, 20:00h: Noche Juvenil con Itiel Arroyo y Enoc Parra.">
 <meta property="og:image" content="https://obuenoh.github.io/a-los-pies-del-rey-previa/aniversario/img/hechos28-final.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#120B07">
@@ -22,7 +22,7 @@
   --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
   --bg:#120B07; --bg2:#21140C;
   --tx:#F6EEE5; --tx2:rgba(246,238,229,.74); --tx3:rgba(246,238,229,.6);
-  --luz:#ECC198; --luz2:#F4D5B2; --barro:#AE662B;
+  --luz:#ECC198; --luz2:#F4D5B2; --oro:#B98A3E;
   --vidrio-a:rgba(255,236,218,.11); --vidrio-b:rgba(255,236,218,.03);
   --linea:rgba(255,232,210,.16); --brillo:rgba(255,240,225,.3);
   --campo:rgba(255,240,225,.06);
@@ -38,7 +38,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{width:min(1200px,100% - 40px);margin-inline:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 :focus-visible{outline:2px solid var(--luz);outline-offset:3px;border-radius:10px}
-section{scroll-margin-top:96px}
+section{scroll-margin-top:84px}
 .luz{color:var(--luz)}
 svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 
@@ -47,13 +47,10 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .orbe{position:absolute;border-radius:50%;will-change:transform;animation:flota 28s ease-in-out infinite alternate}
 .orbe.a{width:48vw;height:48vw;left:-10vw;top:-12vw;background:radial-gradient(closest-side,rgba(174,102,43,.42),transparent)}
 .orbe.b{width:40vw;height:40vw;right:-8vw;top:18vh;background:radial-gradient(closest-side,rgba(236,193,152,.2),transparent);animation-duration:34s;animation-delay:-9s}
-.orbe.c{width:46vw;height:46vw;left:24vw;bottom:-24vw;background:radial-gradient(closest-side,rgba(130,56,16,.5),transparent);animation-duration:40s;animation-delay:-15s}
 @keyframes flota{to{transform:translate3d(4vw,5vh,0) scale(1.12)}}
-.grano{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 /* ── Vidrio ── */
 .vidrio{position:relative;border-radius:var(--r-lg);background:linear-gradient(140deg,var(--vidrio-a),var(--vidrio-b));-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);border:1px solid var(--linea);box-shadow:inset 0 1px 0 var(--brillo),0 30px 60px -30px rgba(0,0,0,.6);isolation:isolate}
-.vidrio::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(120% 70% at 10% -10%,rgba(255,236,218,.16),transparent 55%)}
 
 /* ── Botones ── */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:-.005em;white-space:nowrap;transition:transform .25s var(--ease),background-color .25s,border-color .25s,box-shadow .25s}
@@ -68,107 +65,60 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;width:min(1120px,100% - 24px);border-radius:999px;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 20px}
 .marca{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:-.01em;margin-right:auto}
 .marca svg{width:30px;height:17px;color:var(--luz)}
-.nav nav{display:flex;gap:4px}
-.nav nav a{padding:10px 14px;border-radius:999px;font-size:14px;color:var(--tx2);transition:color .2s,background-color .2s}
+.nav nav{display:flex;gap:2px}
+.nav nav a{padding:10px 13px;border-radius:999px;font-size:14px;color:var(--tx2);transition:color .2s,background-color .2s}
 .nav nav a:hover{color:var(--tx);background:rgba(255,240,225,.07)}
 .nav .btn{min-height:42px;padding:0 20px;font-size:14px}
 
 /* ── Portada ── */
-.hero-fijo{min-height:100svh;display:flex;align-items:center;padding:120px 0 64px}
+.hero-fijo{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 64px}
 .anima .hero{height:250svh}
 .anima .hero-fijo{position:sticky;top:0;height:100svh;min-height:0;padding:96px 0 32px}
 .hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center}
 .hero .wrap > :first-child{position:relative;z-index:2}
 .hero h1{font-size:clamp(44px,6.2vw,92px);line-height:1.02;font-weight:500;letter-spacing:-.04em;max-width:12ch}
-.lead{font-size:clamp(17px,1.4vw,20px);color:var(--tx2);max-width:46ch;margin-top:26px}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--tx2);max-width:44ch;margin-top:26px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .visual{position:relative;justify-self:center;width:min(100%,520px)}
 .visual img{position:relative;width:100%;max-height:70svh;object-fit:contain}
 .lienzo{display:none;position:relative;width:100%;aspect-ratio:640/870}
 .con-escena .lienzo{display:block}
 .con-escena .respaldo{display:none}
-/* Hechos 28: el vídeo de la Biblia, fotograma a fotograma con el scroll */
 .video28{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:50% 56%}
 .video28,.respaldo{-webkit-mask-image:radial-gradient(115% 100% at 50% 48%,#000 58%,transparent 100%);mask-image:radial-gradient(115% 100% at 50% 48%,#000 58%,transparent 100%)}
-/* Con movimiento: la imagen sangra hasta el borde derecho y arriba, y se funde con el texto por la izquierda */
-.hero-fijo{position:relative}
 .anima .visual{position:absolute;top:0;right:0;bottom:0;width:62vw;justify-self:auto;pointer-events:none}
 .anima .lienzo{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto}
 .anima .respaldo{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 56%}
 .anima .video28,.anima .respaldo{-webkit-mask-image:linear-gradient(to right,transparent,#000 40%),linear-gradient(to bottom,transparent,#000 14%,#000 84%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 40%),linear-gradient(to bottom,transparent,#000 14%,#000 84%,transparent);mask-composite:intersect}
-
-/* Entrada de la portada */
 .js .entra{animation:entra 1s var(--ease) both;animation-delay:var(--d,0s)}
 @keyframes entra{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 .js .entra-v{animation:entraV 1.4s var(--ease) both;animation-delay:.25s}
 @keyframes entraV{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:none}}
 
-/* ── Secciones ── */
-.seccion{padding:clamp(64px,8vw,112px) 0}
-.cab{max-width:640px;margin-bottom:clamp(32px,5vw,56px)}
-.cab h2,.insc h2,.llegar h2{font-size:clamp(34px,4.2vw,58px);line-height:1.05;font-weight:500;letter-spacing:-.035em}
-.cab p,.insc-t p,.llegar p{color:var(--tx2);margin-top:18px;max-width:52ch}
-
-/* Programa: lista de días + panel */
-.programa{display:grid;grid-template-columns:340px 1fr;gap:20px;align-items:start}
-.dias{padding:10px;display:grid;gap:6px}
-.dia{display:flex;align-items:center;gap:16px;width:100%;padding:16px 18px;border-radius:var(--r-md);text-align:left;border:1px solid transparent;transition:background-color .25s,border-color .25s}
-.dia:hover{background:rgba(255,240,225,.05)}
-.dia[aria-selected="true"]{background:rgba(255,240,225,.1);border-color:var(--linea);box-shadow:inset 0 1px 0 rgba(255,240,225,.14)}
-.dia .num{font-size:13px;font-weight:600;color:var(--tx3);font-variant-numeric:tabular-nums;width:22px}
-.dia[aria-selected="true"] .num{color:var(--luz)}
-.dia b{display:block;font-size:18px;font-weight:600;letter-spacing:-.01em}
-.dia small{display:block;font-size:13.5px;color:var(--tx3)}
-.dia .flecha{margin-left:auto;opacity:.35;transition:opacity .25s,transform .25s var(--ease)}
-.dia[aria-selected="true"] .flecha{opacity:1;transform:translateX(2px);color:var(--luz)}
-.panel{border-radius:var(--r-xl);padding:clamp(22px,3vw,36px);transform-origin:0 50%}
-.panel h3{font-size:clamp(24px,2.4vw,32px);font-weight:500;letter-spacing:-.025em}
-.actividades{margin-top:24px;display:grid;gap:12px}
-.act{display:grid;grid-template-columns:112px 1fr auto;gap:20px;align-items:center;padding:20px 20px 20px 22px;border-radius:20px;background:rgba(255,240,225,.05);border:1px solid rgba(255,232,210,.1)}
-.act .hora{font-size:28px;font-weight:500;color:var(--tx);letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1;margin:0}
-.act .hora small{font-size:15px;color:var(--tx3);margin-left:2px;letter-spacing:0}
-.act h4{font-size:19px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
-.act p{color:var(--tx2);font-size:15px;margin-top:2px}
-.chip{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:500;background:rgba(236,193,152,.14);color:var(--luz)}
-.act .btn{min-height:44px;padding:0 18px;font-size:14px}
-
-
-/* ── Ritmo de la página: hojas claras (papel de Biblia) y oscuras (cuero) que suben una sobre otra ── */
+/* ── Hojas: claras (papel de Biblia) y oscuras (cuero) que suben una sobre otra ── */
+.seccion{padding:clamp(72px,9vw,124px) 0}
 .hoja{position:relative;border-radius:36px 36px 0 0;margin-top:-36px}
 .oscura{background:radial-gradient(80% 60% at 85% 0%,#2B180C,#140C07 62%)}
-.claro{--tx:#1F160F;--tx2:rgba(31,22,15,.74);--tx3:rgba(31,22,15,.58);--linea:rgba(31,22,15,.13);--campo:#FBF7F1;--luz:#9A6A2A;
-  background:#F4EDE2;color:var(--tx)}
-.claro > *{position:relative}
-.claro .vidrio{background:#FFFFFF;border:1px solid rgba(31,22,15,.08);box-shadow:0 24px 50px -32px rgba(70,40,15,.38);-webkit-backdrop-filter:none;backdrop-filter:none}
-.claro .vidrio::before{display:none}
+.claro{--tx:#1F160F;--tx2:rgba(31,22,15,.74);--tx3:rgba(31,22,15,.58);--linea:rgba(31,22,15,.13);--campo:#FBF7F1;--luz:#9A6A2A;background:#F4EDE2;color:var(--tx)}
 .claro .btn-p{background:#1F160F;color:#F6EEE5;box-shadow:0 12px 28px -14px rgba(31,22,15,.55)}
 .claro .btn-p:hover{background:#3A2718}
 .claro .btn-s{border-color:rgba(31,22,15,.2);background:transparent;color:var(--tx)}
 .claro .btn-s:hover{background:rgba(31,22,15,.05);border-color:rgba(31,22,15,.3)}
-.claro .chip{background:rgba(185,138,62,.16);color:#7A531B}
-.claro .dia:hover{background:rgba(31,22,15,.04)}
-.claro .dia[aria-selected="true"]{background:#F4EDE2;border-color:rgba(31,22,15,.08);box-shadow:none}
-.claro .dia[aria-selected="true"] .num,.claro .dia[aria-selected="true"] .flecha{color:#9A6A2A}
-.claro .act{background:#FBF7F1;border-color:rgba(31,22,15,.07)}
-.claro .campo input{background:var(--campo);border-color:rgba(31,22,15,.16);color:var(--tx)}
-.claro .campo input::placeholder{color:rgba(31,22,15,.38)}
-.claro .campo input:focus{border-color:#B98A3E;background:#fff;box-shadow:0 0 0 4px rgba(185,138,62,.18)}
-.claro .opcion{background:var(--campo)}
-.claro .opcion:hover{background:#fff}
-.claro .opcion:has(input:checked){border-color:#B98A3E;background:rgba(185,138,62,.1)}
-.claro .check{border-color:rgba(31,22,15,.3)}
-.claro .opcion input:checked ~ .check,.claro .acepto input:checked ~ .check{background:#1F160F;border-color:#1F160F}
-.claro .check svg{stroke:#F6EEE5}
-.claro .error{color:#A8431A}
-.claro .nota .i{color:#B98A3E}
-.claro .hecho .ok{background:#1F160F;color:#F6EEE5}
 .claro :focus-visible{outline-color:#9A6A2A}
+.ante{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--luz);letter-spacing:.01em}
+.ante::before{content:"";width:22px;height:1px;background:currentColor}
+.titulo{font-size:clamp(36px,4.6vw,68px);line-height:1.03;font-weight:500;letter-spacing:-.04em;margin-top:14px}
+.texto{color:var(--tx2);font-size:clamp(17px,1.35vw,19px);max-width:56ch;margin-top:20px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;background:rgba(236,193,152,.14);color:var(--luz)}
+.chip i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.claro .chip{background:rgba(185,138,62,.16);color:#7A531B}
+.chip.vivo i{animation:late 1.8s ease-in-out infinite}
+@keyframes late{50%{opacity:.25}}
 
-
-/* Historia: cada año es una hoja */
+/* ── Historia ── */
 .historia .hist{max-width:860px}
 .historia h2{font-size:clamp(40px,5.4vw,84px);line-height:1.02;font-weight:500;letter-spacing:-.04em}
-.historia p{color:var(--tx2);font-size:clamp(17px,1.4vw,20px);max-width:58ch;margin-top:26px}
+.historia .texto{margin-top:26px;font-size:clamp(17px,1.4vw,20px)}
 .hitos{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(44px,6vw,80px);border-top:1px solid var(--linea)}
 .hitos div{padding:26px 24px 0}
 .hitos div + div{border-left:1px solid var(--linea)}
@@ -176,52 +126,113 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .hitos dt{font-size:clamp(44px,5vw,76px);font-weight:500;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
 .hitos div:nth-child(2) dt{color:var(--luz)}
 .hitos dd{margin-top:12px;color:var(--tx3);font-size:15px}
-.historia{padding-bottom:clamp(40px,6vw,72px)}
-.programa-sec{padding-top:clamp(40px,6vw,72px)}
-/* Lunes y martes: foto cálida de la alabanza */
-.sigue2{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,6vw,88px);align-items:center}
-.foto-sigue{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(0,0,0,.75)}
-.foto-sigue img{width:100%;height:100%;object-fit:cover}
-.sigue2 h2{font-size:clamp(34px,4.2vw,58px);line-height:1.05;font-weight:500;letter-spacing:-.035em}
-.sigue-lista{list-style:none;margin:30px 0 32px}
-.sigue-lista li{display:grid;grid-template-columns:100px 78px 1fr;gap:2px 16px;padding:18px 0;border-top:1px solid var(--linea);align-items:baseline}
-.sigue-lista li:last-child{border-bottom:1px solid var(--linea)}
-.sigue-lista .dia-c{font-weight:600}
-.sigue-lista .hora-c{color:var(--luz);font-variant-numeric:tabular-nums}
-.sigue-lista b{font-weight:600;font-size:18px;letter-spacing:-.01em}
-.sigue-lista small{grid-column:3;color:var(--tx3);font-size:14.5px}
-.pie{background:#140C07}
 
-/* Inscripción */
-.insc{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,72px);align-items:start}
-.nota{display:flex;gap:12px;align-items:flex-start;margin-top:28px;padding:16px 18px;border-radius:var(--r-md);font-size:14.5px;color:var(--tx2);max-width:42ch}
-.nota .i{color:var(--luz);margin-top:1px}
-.form{border-radius:var(--r-xl);padding:clamp(22px,3vw,36px)}
-form{display:grid;gap:20px}
-.fila{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* ── La semana: línea de tiempo que se dibuja al bajar ── */
+.semana-cab{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.linea-dias{position:relative;margin:clamp(44px,6vw,72px) 0 clamp(36px,5vw,56px);display:grid;grid-template-columns:repeat(5,1fr)}
+.linea-dias::before,.linea-dias .avance{content:"";position:absolute;left:10%;right:10%;top:9px;height:2px;border-radius:2px;background:var(--linea)}
+.linea-dias .avance{background:linear-gradient(90deg,var(--luz),#E8A86A);transform-origin:left;transform:scaleX(var(--p,0))}
+.nodo{position:relative;display:grid;justify-items:center;gap:12px;text-align:center}
+.nodo .pt{width:20px;height:20px;border-radius:50%;background:#140C07;border:2px solid var(--linea);transition:border-color .4s,background-color .4s,box-shadow .4s}
+.nodo.on .pt{border-color:var(--luz);background:var(--luz);box-shadow:0 0 0 6px rgba(236,193,152,.16)}
+.nodo b{font-size:clamp(22px,2.4vw,32px);font-weight:500;letter-spacing:-.03em;line-height:1;transition:color .4s;color:var(--tx3)}
+.nodo.on b{color:var(--tx)}
+.nodo small{font-size:13px;color:var(--tx3);font-weight:500}
+.tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tarjeta{display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:var(--r-lg);transition:transform .45s var(--ease),border-color .3s}
+.tarjeta .meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--tx3);letter-spacing:.02em}
+.tarjeta h3{font-size:26px;font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.tarjeta p{color:var(--tx2);font-size:15.5px}
+.tarjeta .ir{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:var(--luz)}
+.tarjeta .ir .i{width:17px;height:17px;transition:transform .3s var(--ease)}
+.tarjeta:hover .ir .i{transform:translateX(4px)}
+.tarjeta.destacada{background:linear-gradient(160deg,rgba(236,193,152,.2),rgba(236,193,152,.04));border-color:rgba(236,193,152,.35)}
+.sede{margin-top:16px;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;padding:22px 26px;border-radius:var(--r-lg)}
+.sede .ico{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:rgba(236,193,152,.14);color:var(--luz)}
+.sede b{display:block;font-size:17px;font-weight:600}
+.sede span{color:var(--tx2);font-size:15px}
+@media (hover:hover){.tarjeta:hover{transform:translateY(-4px);border-color:rgba(255,232,210,.3)}}
+
+/* ── Días 4 al 6 ── */
+.apertura-cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.dias3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(36px,5vw,56px)}
+.dia3{position:relative;overflow:hidden;padding:30px 28px 32px;border-radius:var(--r-lg);background:#FFFFFF;border:1px solid rgba(31,22,15,.08);box-shadow:0 24px 50px -32px rgba(70,40,15,.38);transition:transform .45s var(--ease),box-shadow .45s}
+.dia3 .num{position:absolute;right:18px;top:6px;font-size:clamp(88px,8vw,124px);font-weight:600;letter-spacing:-.06em;line-height:1;color:rgba(185,138,62,.13);transition:color .45s}
+.dia3 small{position:relative;display:block;font-size:13px;font-weight:600;color:#7A531B;letter-spacing:.02em}
+.dia3 h3{position:relative;font-size:clamp(24px,2.2vw,30px);font-weight:600;letter-spacing:-.025em;line-height:1.15;margin-top:56px}
+.dia3 p{position:relative;color:var(--tx2);margin-top:10px;font-size:15.5px}
+@media (hover:hover){.dia3:hover{transform:translateY(-5px);box-shadow:0 34px 60px -34px rgba(70,40,15,.5)}.dia3:hover .num{color:rgba(185,138,62,.28)}}
+
+/* ── Lunes 7: Noche Juvenil ── */
+.noche{overflow:hidden}
+.cinta{display:flex;width:max-content;gap:0;font-size:clamp(64px,10vw,150px);font-weight:700;letter-spacing:-.05em;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(236,193,152,.28);white-space:nowrap;user-select:none;margin-bottom:clamp(40px,6vw,72px)}
+.cinta span{padding-right:.35em}
+.anima .cinta{animation:cinta 38s linear infinite}
+@keyframes cinta{to{transform:translateX(-50%)}}
+.noche-g{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,5vw,72px);align-items:start}
+.noche h2{font-size:clamp(54px,7vw,108px);line-height:.95;font-weight:600;letter-spacing:-.05em;margin-top:18px}
+.datos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;color:var(--tx2);font-size:16px}
+.datos b{color:var(--tx);font-weight:600}
+.cuenta{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px;max-width:460px}
+.cuenta div{padding:16px 10px 14px;border-radius:18px;text-align:center}
+.cuenta b{display:block;font-size:clamp(30px,3vw,42px);font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.cuenta b.tic{animation:tic .5s var(--ease)}
+@keyframes tic{from{transform:translateY(-6px);opacity:.4}to{transform:none;opacity:1}}
+.cuenta small{display:block;margin-top:6px;font-size:12.5px;color:var(--tx3);font-weight:500}
+.cuenta.fin{display:block;max-width:none}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.invitados{display:grid;gap:16px}
+.invitado{display:grid;grid-template-columns:180px 1fr;gap:22px;align-items:center;padding:14px;border-radius:var(--r-lg)}
+.invitado figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:4/5}
+.invitado img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+@media (hover:hover){.invitado:hover img{transform:scale(1.05)}}
+.invitado small{font-size:13px;font-weight:600;color:var(--luz);letter-spacing:.02em}
+.invitado h3{font-size:clamp(26px,2.6vw,34px);font-weight:600;letter-spacing:-.035em;line-height:1.05;margin-top:6px}
+.invitado p{color:var(--tx2);font-size:15.5px;margin-top:10px;padding-right:10px}
+
+/* ── Martes 8: página sellada ── */
+.martes-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.sellada{position:relative;aspect-ratio:4/5;max-width:440px;width:100%;justify-self:center;border-radius:10px;padding:46px 40px;background:linear-gradient(160deg,#FFFDF9,#F1E7D7);box-shadow:0 40px 80px -40px rgba(70,40,15,.55),0 0 0 1px rgba(31,22,15,.06);transform:rotate(-2.5deg);transition:transform .8s var(--ease)}
+.sellada::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.65) 50%,transparent 65%);background-size:250% 100%;background-position:120% 0;pointer-events:none}
+.anima .sellada::after{animation:brilla 5.5s ease-in-out infinite}
+@keyframes brilla{0%,55%{background-position:120% 0}100%{background-position:-60% 0}}
+@media (hover:hover){.sellada:hover{transform:rotate(0deg) translateY(-6px)}}
+.sellada .cab-p{display:flex;justify-content:space-between;font-size:12px;font-weight:600;letter-spacing:.08em;color:rgba(31,22,15,.45)}
+.sellada .renglones{margin-top:34px;display:grid;gap:13px}
+.sellada .renglones i{display:block;height:9px;border-radius:5px;background:rgba(31,22,15,.1)}
+.sellada .renglones i:nth-child(3n){width:78%}
+.sellada .renglones i:nth-child(4n){width:64%}
+.lacre{position:absolute;left:50%;top:56%;width:118px;height:118px;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#C24A33,#8E2516 60%,#6B1A0F);box-shadow:0 10px 24px -8px rgba(107,26,15,.7),inset 0 2px 6px rgba(255,255,255,.25),inset 0 -6px 12px rgba(0,0,0,.25);color:#F6D7C4;font-size:36px;font-weight:700;letter-spacing:-.04em}
+.lacre::before{content:"";position:absolute;inset:9px;border-radius:50%;border:1.5px dashed rgba(246,215,196,.45)}
+.anima .lacre{animation:respira 4s ease-in-out infinite}
+@keyframes respira{50%{transform:translate(-50%,-50%) scale(1.04)}}
+.fichas{display:grid;gap:0;margin-top:30px;border-top:1px solid var(--linea)}
+.fichas div{display:grid;grid-template-columns:110px 1fr auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--linea)}
+.fichas dt{font-size:14px;font-weight:600;color:var(--tx3)}
+.fichas dd{font-weight:600}
+.fichas em{font-style:normal;font-size:13px;font-weight:600;color:#7A531B}
+.aviso{margin-top:clamp(48px,7vw,88px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,64px);align-items:start;padding:clamp(24px,4vw,44px);border-radius:var(--r-xl);background:#1F160F;color:#F6EEE5;--tx:#F6EEE5;--tx2:rgba(246,238,229,.74);--tx3:rgba(246,238,229,.6);--linea:rgba(255,232,210,.16);--campo:rgba(255,240,225,.06);--luz:#ECC198}
+.aviso h3{font-size:clamp(28px,3vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.aviso > div > p{color:var(--tx2);margin-top:12px}
+.aviso .btn-p{background:var(--luz);color:#1B130F}
+.aviso .btn-p:hover{background:var(--luz2)}
+
+/* ── Formulario (aviso del martes 8) ── */
+form{display:grid;gap:18px}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .campo{display:grid;gap:8px;align-content:start}
-.campo label,.grupo legend{font-size:14px;font-weight:500;color:var(--tx2)}
-.opc{color:var(--tx3);font-weight:400}
-.campo input{height:54px;padding:0 18px;border-radius:14px;border:1px solid var(--linea);background:var(--campo);color:var(--tx);font:500 16px var(--font);transition:border-color .2s,box-shadow .2s,background-color .2s;-webkit-appearance:none;appearance:none}
+.campo label{font-size:14px;font-weight:500;color:var(--tx2)}
+.campo input{height:54px;padding:0 18px;border-radius:14px;border:1px solid var(--linea);background:var(--campo);color:var(--tx);font:500 16px var(--font);transition:border-color .2s,box-shadow .2s,background-color .2s;-webkit-appearance:none;appearance:none;width:100%}
 .campo input::placeholder{color:rgba(246,238,229,.38);font-weight:400}
 .campo input:focus{outline:none;border-color:var(--luz);background:rgba(255,240,225,.09);box-shadow:0 0 0 4px rgba(236,193,152,.16)}
 .campo input[aria-invalid="true"]{border-color:#E58A63}
-.grupo{border:0;display:grid;gap:10px}
-.grupo legend{margin-bottom:10px}
-.opciones{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.opcion{position:relative;display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:18px;border:1px solid var(--linea);background:var(--campo);cursor:pointer;transition:border-color .2s,background-color .2s}
-.opcion:hover{background:rgba(255,240,225,.09)}
-.opcion input,.acepto input{position:absolute;opacity:0;width:1px;height:1px}
-.check{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1.5px solid rgba(255,232,210,.4);transition:background-color .2s,border-color .2s}
-.check svg{width:14px;height:14px;stroke:#1B130F;stroke-width:2.4;fill:none;opacity:0;transform:scale(.6);transition:opacity .2s,transform .25s var(--ease)}
-.opcion input:checked ~ .check,.acepto input:checked ~ .check{background:var(--luz);border-color:var(--luz)}
-.opcion input:checked ~ .check svg,.acepto input:checked ~ .check svg{opacity:1;transform:none}
-.opcion:has(input:checked){border-color:rgba(236,193,152,.6);background:rgba(236,193,152,.1)}
-.opcion input:focus-visible ~ .check,.acepto input:focus-visible ~ .check{outline:2px solid var(--luz);outline-offset:3px}
-.opcion b{display:block;font-size:15.5px;font-weight:600;line-height:1.35}
-.opcion small{display:block;font-size:13.5px;color:var(--tx3);margin-top:2px}
 .acepto{position:relative;display:flex;gap:14px;align-items:flex-start;cursor:pointer;font-size:14.5px;color:var(--tx2);line-height:1.5}
-.acepto .check{border-radius:7px;width:22px;height:22px;margin-top:1px}
+.acepto input{position:absolute;opacity:0;width:1px;height:1px}
+.check{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:7px;margin-top:1px;border:1.5px solid rgba(255,232,210,.4);transition:background-color .2s,border-color .2s}
+.check svg{width:14px;height:14px;stroke:#1B130F;stroke-width:2.4;fill:none;opacity:0;transform:scale(.6);transition:opacity .2s,transform .25s var(--ease)}
+.acepto input:checked ~ .check{background:var(--luz);border-color:var(--luz)}
+.acepto input:checked ~ .check svg{opacity:1;transform:none}
+.acepto input:focus-visible ~ .check{outline:2px solid var(--luz);outline-offset:3px}
 .legal{font-size:14px;color:var(--tx3);margin-left:36px}
 .legal summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;width:max-content;max-width:100%}
 .legal p{margin-top:8px;line-height:1.55}
@@ -232,34 +243,37 @@ form{display:grid;gap:20px}
 .enviar[disabled]{opacity:.6;cursor:progress}
 .estado{font-size:14.5px;color:var(--tx2);text-align:center}
 .estado:empty{display:none}
-.hecho{text-align:center;padding:28px 8px}
-.hecho .ok{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 20px;border-radius:50%;background:var(--luz);color:#1B130F}
-.hecho .ok svg{width:30px;height:30px;stroke:currentColor;stroke-width:2.4;fill:none}
-.hecho h3{font-size:28px;font-weight:600;letter-spacing:-.02em}
-.hecho p{color:var(--tx2);margin-top:10px}
+.hecho{text-align:center;padding:24px 8px}
+.hecho .ok{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 18px;border-radius:50%;background:var(--luz);color:#1B130F}
+.hecho .ok svg{width:28px;height:28px;stroke:currentColor;stroke-width:2.4;fill:none}
+.hecho h4{font-size:26px;font-weight:600;letter-spacing:-.02em}
+.hecho p{color:var(--tx2);margin-top:8px}
 
-/* Cómo llegar */
+/* ── Sede ── */
 .llegar{border-radius:var(--r-xl);padding:14px;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(20px,4vw,56px);align-items:center}
 .llegar img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
 .llegar .txt{padding:16px 16px 16px 0}
-.llegar address{font-style:normal;font-size:clamp(20px,1.8vw,24px);font-weight:500;letter-spacing:-.015em;line-height:1.4;margin-top:22px}
+.llegar h2{font-size:clamp(32px,3.6vw,50px);line-height:1.05;font-weight:500;letter-spacing:-.035em;margin-top:12px}
+.llegar address{font-style:normal;font-size:clamp(19px,1.7vw,22px);font-weight:500;letter-spacing:-.015em;line-height:1.45;margin-top:18px}
+.llegar p{color:var(--tx2);margin-top:12px;font-size:15.5px}
 
-/* Pie */
-.pie{padding:48px 0 calc(40px + env(safe-area-inset-bottom));color:var(--tx3);font-size:14px}
+/* ── Pie y WhatsApp ── */
+.pie{background:#140C07;padding:48px 0 calc(40px + env(safe-area-inset-bottom));color:var(--tx3);font-size:14px}
 .pie .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;border-top:1px solid var(--linea);padding-top:28px}
 .pie a{color:var(--tx2)}
 .pie a:hover{color:var(--tx)}
 .pie nav{display:flex;gap:20px}
-
-/* WhatsApp flotante */
 .wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:19;display:flex;align-items:center;gap:10px;padding:12px 18px 12px 14px;border-radius:999px;font-size:14px;font-weight:600}
 .wa .i{color:var(--luz)}
+.aviso-copia{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;z-index:30;padding:12px 18px;border-radius:999px;background:#F6EEE5;color:#1F160F;font-size:14.5px;font-weight:600;transition:opacity .3s,transform .4s var(--ease);pointer-events:none}
+.aviso-copia.ver{opacity:1;transform:translate(-50%,0)}
 
-/* Aparece al llegar */
-.js .revela{opacity:0;transform:translateY(20px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+/* ── Aparece al llegar (con retraso escalonado) ── */
+.js .revela{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
 .js .revela.visto{opacity:1;transform:none}
 
 /* ── Móvil ── */
+@media (max-width:1080px){.nav nav a.opc-nav{display:none}}
 @media (max-width:980px){
   .nav nav{display:none}
   .hero-fijo{padding-top:104px;min-height:auto}
@@ -273,59 +287,61 @@ form{display:grid;gap:20px}
   .visual img{max-height:46svh}
   .anima .visual{top:auto;left:0;right:0;bottom:0;width:auto;height:max(240px,calc(100svh - 400px))}
   .anima .video28,.anima .respaldo{object-position:50% 62%;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 30%,#000 90%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 30%,#000 90%,transparent)}
-            .programa{grid-template-columns:1fr}
-  .dias{grid-template-columns:repeat(3,1fr);padding:6px;border-radius:20px}
-  .dia{flex-direction:column;align-items:flex-start;gap:2px;padding:12px 12px;white-space:nowrap}
-  .dia .num,.dia .flecha{display:none}
-  .dia b{font-size:15.5px}
-  .dia small{font-size:12px}
-  .act{grid-template-columns:1fr;gap:12px;padding:18px}
-  .act .btn{justify-self:start}
-  .insc{grid-template-columns:1fr}
-  .sigue2{grid-template-columns:1fr}
+  .hoja{border-radius:26px 26px 0 0;margin-top:-26px}
   .hitos{grid-template-columns:1fr}
   .hitos div{padding:22px 0;border-left:0!important}
   .hitos div + div{border-top:1px solid var(--linea)}
-  .foto-sigue{aspect-ratio:16/11}
-  .sigue-lista li{grid-template-columns:1fr auto}
-  .sigue-lista b,.sigue-lista small{grid-column:1/-1}
-  .hoja{border-radius:26px 26px 0 0;margin-top:-26px}
-  .llegar{grid-template-columns:1fr}
+  .semana-cab{grid-template-columns:1fr}
+  .tarjetas,.dias3{grid-template-columns:1fr}
+  .sede{grid-template-columns:auto 1fr}
+  .sede .btn{grid-column:1/-1;justify-self:start}
+  .noche-g,.martes-g,.aviso,.llegar{grid-template-columns:1fr}
+  .invitado{grid-template-columns:120px 1fr;gap:16px}
+  .sellada{max-width:340px}
   .llegar .txt{padding:6px 10px 14px}
 }
 @media (max-width:560px){
   .marca span{font-size:14px}
-  .fila,.opciones{grid-template-columns:1fr}
+  .fila{grid-template-columns:1fr}
   .ctas .btn{flex:1}
   .wa{padding:14px}
   .wa span{display:none}
-    }
+  .nodo b{font-size:20px}
+  .nodo small{font-size:12px}
+  .cuenta{gap:8px}
+  .acciones .btn{flex:1 1 100%}
+  .fichas div{grid-template-columns:1fr auto}
+  .fichas dt{grid-column:1/-1}
+  .invitado{grid-template-columns:1fr}
+  .invitado figure{aspect-ratio:16/12}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .orbe,.js .entra,.js .entra-v{animation:none}
+  .orbe,.js .entra,.js .entra-v,.chip.vivo i{animation:none}
   .js .revela{opacity:1;transform:none;transition:none}
+  .linea-dias .avance{transform:scaleX(1)}
 }
 </style>
 </head>
 <body>
-<div class="escena" aria-hidden="true"><div class="orbe a"></div><div class="orbe b"></div><div class="orbe c"></div><div class="grano"></div></div>
+<div class="escena" aria-hidden="true"><div class="orbe a"></div><div class="orbe b"></div></div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="montes" viewBox="0 9 32 17.4"><path d="M0,22.6 L10,12.75 L15.1,17.9 M5.75,17 L10,14.95 L15.1,17.9 M11.25,14 L15.5,9.75 L23.6,17.9 M11.1,13.85 L15.5,12.6 L20.2,14.45 M10.4,22.6 L16.8,16.2 L23.2,22.6 M5.3,22.6 L10.7,17.2 L13.25,19.75 M21.05,20.45 L25.4,16.1 L31.9,22.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
   <symbol id="cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
-  <symbol id="flecha" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="baja" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
   <symbol id="externo" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
-  <symbol id="candado" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+  <symbol id="compartir" viewBox="0 0 24 24"><circle cx="17" cy="5.5" r="2.5"/><circle cx="6.5" cy="12" r="2.5"/><circle cx="17" cy="18.5" r="2.5"/><path d="m8.7 10.7 6.1-3.9M8.7 13.3l6.1 3.9"/></symbol>
   <symbol id="charla" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5Z"/><path d="M9 10.5h6M9 13.5h4"/></symbol>
   <symbol id="tic" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 </svg>
 
 <header class="nav vidrio">
   <a class="marca" href="#inicio" aria-label="A los Pies del Rey, inicio"><svg aria-hidden="true"><use href="#montes"/></svg><span>A los Pies del Rey</span></a>
-  <nav aria-label="Secciones"><a href="#historia">Historia</a><a href="#programa">Programa</a><a href="#inscripcion">Inscripción</a><a href="#llegar">Cómo llegar</a></nav>
-  <a class="btn btn-p" href="#inscripcion">Apúntate</a>
+  <nav aria-label="Secciones"><a class="opc-nav" href="#historia">Historia</a><a href="#semana">La semana</a><a href="#lunes-7">Lunes 7</a><a href="#martes-8">Martes 8</a><a class="opc-nav" href="#sede">Cómo llegar</a></nav>
+  <a class="btn btn-p" href="#lunes-7">Noche Juvenil</a>
 </header>
 
 <main>
@@ -333,164 +349,205 @@ form{display:grid;gap:20px}
     <div class="hero-fijo">
     <div class="wrap">
       <div>
-        <h1 class="entra" style="--d:.1s">28 años. <span class="luz">Siempre, una nueva historia.</span></h1>
-        <p class="lead entra" style="--d:.3s">Del 4 al 8 de diciembre celebramos el aniversario de A los Pies del Rey: cinco días para honrar lo que Dios ha hecho desde 1998 y abrir juntos las páginas que vienen.</p>
+        <h1 class="entra" style="--d:.1s">Aniversario 28. <span class="luz">Siempre, una nueva historia.</span></h1>
+        <p class="lead entra" style="--d:.3s">Del 4 al 8 de diciembre, en A los Pies del Rey Murcia-Casillas. 1998–2026.</p>
         <div class="ctas entra" style="--d:.42s">
-          <a class="btn btn-p" href="#programa">Ver el programa <svg class="i" aria-hidden="true"><use href="#baja"/></svg></a>
-          <a class="btn btn-s" href="#inscripcion">Apúntate</a>
+          <a class="btn btn-p" href="#semana">Ver la semana <svg class="i" aria-hidden="true"><use href="#baja"/></svg></a>
+          <a class="btn btn-s" href="#lunes-7">Lunes 7 · Noche Juvenil</a>
         </div>
       </div>
       <div class="visual entra-v">
-        <div class="lienzo" id="lienzo28" role="img" aria-label="Una Biblia abierta. Al bajar, sus páginas se levantan y se convierten en el 28 de la campaña APR 28"></div>
-        <img class="respaldo" src="img/hechos28-final.webp" width="800" height="1088" alt="El 28 de la campaña APR 28, hecho de rollos de papel, sobre una Biblia abierta">
+        <div class="lienzo" id="lienzo28" role="img" aria-label="Una Biblia abierta. Al bajar, sus páginas se levantan y se convierten en el número 28"></div>
+        <img class="respaldo" src="img/hechos28-final.webp" width="800" height="1088" alt="El número 28 hecho de páginas, sobre una Biblia abierta">
       </div>
     </div>
     </div>
   </section>
 
+  <!-- Historia -->
   <section class="seccion claro hoja historia" id="historia" aria-labelledby="t-historia" style="z-index:3">
     <div class="wrap">
       <div class="hist revela">
-        <h2 id="t-historia">Cada año es una hoja. <span class="luz">Juntas forman un 28.</span></h2>
-        <p>Desde 1998, la fidelidad de Dios ha escrito capítulo tras capítulo en A los Pies del Rey. Veintiocho años de devoción a Cristo, amor a la Palabra, oración, servicio y misiones, formando generaciones en toda la Región de Murcia.</p>
+        <p class="ante">Historia · 1998–2026</p>
+        <h2 id="t-historia" style="margin-top:14px">Cada año es una hoja. <span class="luz">Juntas forman un 28.</span></h2>
+        <p class="texto">Desde 1998 hasta 2026, la fidelidad de Dios ha escrito capítulo tras capítulo en A los Pies del Rey Murcia-Casillas. Veintiocho años de devoción a Cristo, amor a la Palabra, oración, servicio y misiones, formando generaciones en toda la Región de Murcia.</p>
       </div>
-      <dl class="hitos revela">
-        <div><dt>1998</dt><dd>La primera página</dd></div>
-        <div><dt>28</dt><dd>Años de historia</dd></div>
-        <div><dt>2026</dt><dd>Comenzamos Hechos 29</dd></div>
+      <dl class="hitos">
+        <div class="revela"><dt>1998</dt><dd>Primera página</dd></div>
+        <div class="revela" style="--d:.12s"><dt data-cuenta="28">28</dt><dd>Años de historia</dd></div>
+        <div class="revela" style="--d:.24s"><dt>2026</dt><dd>Nueva historia</dd></div>
       </dl>
     </div>
   </section>
 
-  <section class="seccion claro programa-sec" id="programa" aria-labelledby="t-programa" style="z-index:3">
+  <!-- La semana -->
+  <section class="seccion oscura hoja" id="semana" aria-labelledby="t-semana" style="z-index:4">
     <div class="wrap">
-      <div class="cab revela">
-        <h2 id="t-programa">El programa, <span class="luz">día a día</span></h2>
-        <p>Elige un día para ver sus actividades. La entrada es libre hasta completar aforo; para el taller del viernes y la salida del domingo, apúntate antes.</p>
-      </div>
-
-      <div class="programa revela">
-        <div class="dias vidrio" role="tablist" aria-label="Días del aniversario">
-          <button class="dia" role="tab" id="t-vie" aria-controls="p-vie" aria-selected="true"><span class="num">04</span><span><b>Viernes 4</b><small>1 actividad</small></span><svg class="i flecha" aria-hidden="true"><use href="#flecha"/></svg></button>
-          <button class="dia" role="tab" id="t-sab" aria-controls="p-sab" aria-selected="false" tabindex="-1"><span class="num">05</span><span><b>Sábado 5</b><small>1 actividad</small></span><svg class="i flecha" aria-hidden="true"><use href="#flecha"/></svg></button>
-          <button class="dia" role="tab" id="t-dom" aria-controls="p-dom" aria-selected="false" tabindex="-1"><span class="num">06</span><span><b>Domingo 6</b><small>2 actividades</small></span><svg class="i flecha" aria-hidden="true"><use href="#flecha"/></svg></button>
-        </div>
-
+      <div class="semana-cab revela">
         <div>
-          <div class="panel vidrio" role="tabpanel" id="p-vie" aria-labelledby="t-vie" tabindex="0">
-            <h3>Viernes 4 de diciembre</h3>
-            <div class="actividades">
-              <article class="act">
-                <p class="hora">20:00<small>h</small></p>
-                <div><h4>Taller de evangelización</h4><p>Con Jacob Bock</p><span class="chip">Con inscripción</span></div>
-                <a class="btn btn-p" href="#inscripcion" data-actividad="taller">Apúntate</a>
-              </article>
-            </div>
-          </div>
-          <div class="panel vidrio" role="tabpanel" id="p-sab" aria-labelledby="t-sab" tabindex="0">
-            <h3>Sábado 5 de diciembre</h3>
-            <div class="actividades">
-              <article class="act">
-                <p class="hora">19:00<small>h</small></p>
-                <div><h4>1ª Reunión de Aniversario</h4><p>Con Jacob Bock</p></div>
-                <a class="btn btn-s" href="#llegar">Cómo llegar</a>
-              </article>
-            </div>
-          </div>
-          <div class="panel vidrio" role="tabpanel" id="p-dom" aria-labelledby="t-dom" tabindex="0">
-            <h3>Domingo 6 de diciembre</h3>
-            <div class="actividades">
-              <article class="act">
-                <p class="hora">11:00<small>h</small></p>
-                <div><h4>2ª Reunión de Aniversario</h4><p>Con Itiel Arroyo</p></div>
-                <a class="btn btn-s" href="#llegar">Cómo llegar</a>
-              </article>
-              <article class="act">
-                <p class="hora">15:00<small>h</small></p>
-                <div><h4>Salida de evangelización por Murcia</h4><p>Con Jacob Bock</p><span class="chip">Con inscripción</span></div>
-                <a class="btn btn-p" href="#inscripcion" data-actividad="salida">Apúntate</a>
-              </article>
-            </div>
-          </div>
+          <p class="ante">Semana especial · 4 al 8 de diciembre</p>
+          <h2 class="titulo" id="t-semana">Siempre, una nueva historia.</h2>
+          <p class="texto">Cinco días para honrar lo que Dios ha hecho desde 1998 y abrir juntos las páginas que vienen.</p>
         </div>
       </div>
 
+      <div class="linea-dias" id="linea-dias" aria-hidden="true">
+        <span class="avance"></span>
+        <div class="nodo" data-en=".1"><span class="pt"></span><b>04</b><small>Viernes</small></div>
+        <div class="nodo" data-en=".3"><span class="pt"></span><b>05</b><small>Sábado</small></div>
+        <div class="nodo" data-en=".5"><span class="pt"></span><b>06</b><small>Domingo</small></div>
+        <div class="nodo" data-en=".7"><span class="pt"></span><b>07</b><small>Lunes</small></div>
+        <div class="nodo" data-en=".9"><span class="pt"></span><b>08</b><small>Martes</small></div>
+      </div>
+
+      <div class="tarjetas">
+        <a class="tarjeta vidrio revela" href="#dias-4-6">
+          <span class="meta"><span>VIE 04 — DOM 06 · DIC</span><span class="chip">Próximamente</span></span>
+          <h3>Días 4 al 6</h3>
+          <p>Fin de semana de apertura del 28º Aniversario en nuestra casa. Adoración, Palabra y celebración en familia.</p>
+          <span class="ir">Ver más <svg class="i" aria-hidden="true"><use href="#flecha"/></svg></span>
+        </a>
+        <a class="tarjeta vidrio destacada revela" href="#lunes-7" style="--d:.1s">
+          <span class="meta"><span>LUNES 07 · DIC · 20:00H</span><span class="chip vivo"><i></i>Confirmado</span></span>
+          <h3>Noche Juvenil</h3>
+          <p>Con Itiel Arroyo y Enoc Parra. Jóvenes de toda la Región de Murcia reunidos en una noche inolvidable.</p>
+          <span class="ir">Entrada libre · Puertas 19:30h <svg class="i" aria-hidden="true"><use href="#flecha"/></svg></span>
+        </a>
+        <a class="tarjeta vidrio revela" href="#martes-8" style="--d:.2s">
+          <span class="meta"><span>MARTES 08 · DIC</span><span class="chip">Por revelar</span></span>
+          <h3>Martes 8</h3>
+          <p>Jornada especial de cierre del Aniversario 28. Una página todavía sellada que muy pronto abriremos.</p>
+          <span class="ir">Recibir aviso <svg class="i" aria-hidden="true"><use href="#flecha"/></svg></span>
+        </a>
+      </div>
+
+      <div class="sede vidrio revela">
+        <span class="ico"><svg class="i" aria-hidden="true"><use href="#pin"/></svg></span>
+        <div><b>A los Pies del Rey Murcia-Casillas</b><span>Entrada libre hasta completar aforo en todas las jornadas.</span></div>
+        <a class="btn btn-s" href="#sede">Cómo llegar</a>
+      </div>
     </div>
   </section>
 
-  <section class="seccion oscura hoja" aria-labelledby="t-sigue" style="z-index:4">
-    <div class="wrap sigue2">
-      <figure class="foto-sigue revela"><img src="img/manos-alzadas.jpg" width="720" height="900" loading="lazy" alt="Personas de espaldas, con las manos alzadas, durante la alabanza en A los Pies del Rey"></figure>
+  <!-- Días 4 al 6 -->
+  <section class="seccion claro hoja" id="dias-4-6" aria-labelledby="t-dias" style="z-index:5">
+    <div class="wrap">
+      <div class="apertura-cab revela">
+        <div>
+          <p class="ante">Viernes 4 — Domingo 6 · Diciembre 2026</p>
+          <h2 class="titulo" id="t-dias">Apertura del Aniversario</h2>
+          <p class="texto">Muy pronto publicaremos los horarios detallados e invitados de las jornadas del viernes 4, sábado 5 y domingo 6 en nuestra casa de Murcia-Casillas.</p>
+        </div>
+        <span class="chip"><i></i>Programa próximamente</span>
+      </div>
+      <div class="dias3">
+        <article class="dia3 revela"><span class="num" aria-hidden="true">04</span><small>Viernes 4 de diciembre</small><h3>Noche de Apertura</h3><p>Altares de adoración, oración y gratitud por 28 años.</p></article>
+        <article class="dia3 revela" style="--d:.1s"><span class="num" aria-hidden="true">05</span><small>Sábado 5 de diciembre</small><h3>Jornada de Aniversario</h3><p>Palabra, familia y comunión en Murcia-Casillas.</p></article>
+        <article class="dia3 revela" style="--d:.2s"><span class="num" aria-hidden="true">06</span><small>Domingo 6 de diciembre</small><h3>Celebración Dominical</h3><p>Reunión especial honrando la historia y lo que viene.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lunes 7: Noche Juvenil -->
+  <section class="seccion oscura hoja noche" id="lunes-7" aria-labelledby="t-noche" style="z-index:6">
+    <div class="cinta" aria-hidden="true"><span>NOCHE JUVENIL</span><span>NOCHE JUVENIL</span><span>NOCHE JUVENIL</span><span>NOCHE JUVENIL</span><span>NOCHE JUVENIL</span><span>NOCHE JUVENIL</span></div>
+    <div class="wrap noche-g">
       <div class="revela">
-        <h2 id="t-sigue">El aniversario sigue <span class="luz">el lunes y el martes</span></h2>
-        <ul class="sigue-lista">
-          <li><span class="dia-c">Lunes 7</span><span class="hora-c">20:00h</span><b>Noche Juvenil</b><small>Itiel Arroyo trae la Palabra y Enoc Parra dirige la adoración. Jóvenes de toda la Región de Murcia. Puertas a las 19:30h.</small></li>
-          <li><span class="dia-c">Martes 8</span><span class="hora-c">11:00h</span><b>3ª Reunión de Aniversario</b><small>Con Itiel Arroyo</small></li>
-        </ul>
-        <a class="btn btn-p" id="enlace-lunes-martes" href="https://www.instagram.com/alospiesdelrey_murcia/" target="_blank" rel="noopener">Ver lunes y martes <svg class="i" aria-hidden="true"><use href="#externo"/></svg></a>
+        <p class="ante">Lunes 7 · Aniversario APR 28</p>
+        <h2 id="t-noche">Noche<br>Juvenil</h2>
+        <p class="datos"><span><b>Lunes 7 de diciembre</b></span><span><b>20:00h</b> · Puertas 19:30h</span><span>Entrada libre</span></p>
+        <p class="texto" style="margin-top:14px">Jóvenes de toda la Región de Murcia, en A los Pies del Rey Murcia-Casillas.</p>
+        <div class="cuenta" id="cuenta" aria-live="off">
+          <div class="vidrio"><b data-u="d">00</b><small>Días</small></div>
+          <div class="vidrio"><b data-u="h">00</b><small>Horas</small></div>
+          <div class="vidrio"><b data-u="m">00</b><small>Min</small></div>
+          <div class="vidrio"><b data-u="s">00</b><small>Seg</small></div>
+        </div>
+        <div class="acciones">
+          <button class="btn btn-p" type="button" id="calendario"><svg class="i" aria-hidden="true"><use href="#cal"/></svg>Añadir al calendario</button>
+          <button class="btn btn-s" type="button" id="invitar"><svg class="i" aria-hidden="true"><use href="#compartir"/></svg>Invitar a un amigo</button>
+          <a class="btn btn-s" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20de%20la%20Libertad%20166%2C%2030007%20Casillas%2C%20Murcia" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
+        </div>
+      </div>
+      <div class="invitados">
+        <article class="invitado vidrio revela" style="--d:.1s">
+          <figure><img src="img/itiel.jpg" width="600" height="750" loading="lazy" alt="Itiel Arroyo predicando con un micrófono"></figure>
+          <div><small>Palabra · Invitado especial</small><h3>Itiel Arroyo</h3><p>Una palabra directa, honesta y transformadora para una generación que no se conforma con leer la historia: quiere escribirla.</p></div>
+        </article>
+        <article class="invitado vidrio revela" style="--d:.2s">
+          <figure><img src="img/enoc.jpg" width="600" height="750" loading="lazy" alt="Enoc Parra cantando con la mano alzada"></figure>
+          <div><small>Adoración · Música en vivo</small><h3>Enoc Parra</h3><p>Una atmósfera de adoración genuina y vibrante, reuniendo las voces de jóvenes de toda la Región de Murcia en una misma noche.</p></div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="seccion claro hoja" id="inscripcion" aria-labelledby="t-insc" style="z-index:5">
-    <div class="wrap insc">
-      <div class="insc-t revela">
-        <h2 id="t-insc">Apúntate en <span class="luz">un minuto</span></h2>
-        <p>Para organizar bien el taller y la salida necesitamos saber quién viene.</p>
-        <p class="nota vidrio"><svg class="i" aria-hidden="true"><use href="#candado"/></svg><span>Solo usamos tus datos para organizar estas actividades.</span></p>
+  <!-- Martes 8: página sellada -->
+  <section class="seccion claro hoja" id="martes-8" aria-labelledby="t-martes" style="z-index:7">
+    <div class="wrap">
+      <div class="martes-g">
+        <div class="revela">
+          <p class="ante">Martes 8 · Diciembre 2026</p>
+          <h2 class="titulo" id="t-martes">Página sellada</h2>
+          <p class="texto">El 28º Aniversario culmina el martes 8 con una cita muy especial. Muy pronto abriremos esta página con todos los detalles, horarios e invitados.</p>
+          <dl class="fichas">
+            <div><dt>Programa</dt><dd>Aniversario APR 28 · Noche especial</dd><em>Próximamente</em></div>
+            <div><dt>Invitados</dt><dd>Por desvelar muy pronto</dd><em>Sellado</em></div>
+            <div><dt>Lugar</dt><dd>A los Pies del Rey Murcia-Casillas</dd><em>Confirmado</em></div>
+          </dl>
+        </div>
+        <div class="sellada revela" style="--d:.15s" aria-hidden="true">
+          <div class="cab-p"><span>HECHOS 29</span><span>08 · XII</span></div>
+          <div class="renglones"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="lacre">28</span>
+        </div>
       </div>
 
-      <div class="form vidrio revela">
-        <form id="formulario" novalidate>
-          <div class="fila">
-            <div class="campo">
-              <label for="nombre">Nombre y apellidos</label>
-              <input id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" required aria-describedby="e-nombre">
-              <p class="error" id="e-nombre" aria-live="polite"></p>
+      <div class="aviso revela" id="aviso">
+        <div>
+          <h3>Sé el primero en abrir esta página</h3>
+          <p>Deja tu correo, WhatsApp o @instagram y te avisaremos en primicia en cuanto revelemos el martes 8.</p>
+        </div>
+        <div class="zona-form">
+          <form id="formulario" novalidate>
+            <div class="fila">
+              <div class="campo">
+                <label for="nombre">Tu nombre</label>
+                <input id="nombre" name="nombre" autocomplete="name" placeholder="Nombre" required aria-describedby="e-nombre">
+                <p class="error" id="e-nombre" aria-live="polite"></p>
+              </div>
+              <div class="campo">
+                <label for="contacto">Email, WhatsApp o @instagram</label>
+                <input id="contacto" name="contacto" autocomplete="email" placeholder="Donde te avisamos" required aria-describedby="e-contacto">
+                <p class="error" id="e-contacto" aria-live="polite"></p>
+              </div>
             </div>
-            <div class="campo">
-              <label for="telefono">Teléfono (WhatsApp)</label>
-              <input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 000 000" required aria-describedby="e-telefono">
-              <p class="error" id="e-telefono" aria-live="polite"></p>
-            </div>
-          </div>
-          <div class="campo">
-            <label for="correo">Correo electrónico <span class="opc">(opcional)</span></label>
-            <input id="correo" name="correo" type="email" autocomplete="email" placeholder="tu@correo.com" aria-describedby="e-correo">
-            <p class="error" id="e-correo" aria-live="polite"></p>
-          </div>
-          <fieldset class="grupo" aria-describedby="e-actividad">
-            <legend>¿A qué te apuntas?</legend>
-            <div class="opciones">
-              <label class="opcion"><input type="checkbox" name="taller" value="si"><span class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tic"/></svg></span><span><b>Taller de evangelización</b><small>Viernes 4, 20:00h</small></span></label>
-              <label class="opcion"><input type="checkbox" name="salida" value="si"><span class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tic"/></svg></span><span><b>Salida de evangelización</b><small>Domingo 6, 15:00h</small></span></label>
-            </div>
-            <p class="error" id="e-actividad" aria-live="polite"></p>
-          </fieldset>
-          <div class="grupo">
-            <label class="acepto"><input type="checkbox" name="consentimiento" value="si" aria-describedby="e-consentimiento"><span class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tic"/></svg></span><span>Acepto que A los Pies del Rey use estos datos solo para organizar estas actividades.</span></label>
+            <label class="acepto"><input type="checkbox" name="consentimiento" value="si" aria-describedby="e-consentimiento"><span class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tic"/></svg></span><span>Acepto que A los Pies del Rey use estos datos solo para avisarme del martes 8.</span></label>
             <p class="error" id="e-consentimiento" aria-live="polite"></p>
             <details class="legal">
               <summary>Cómo tratamos tus datos</summary>
-              <p>Responsable: Iglesia A los Pies del Rey, Avenida de la Libertad, 166, 30007 Casillas (Murcia). Usamos tu nombre, teléfono y correo solo para organizar el taller y la salida de evangelización del aniversario. No los compartimos con nadie y los borramos cuando termina el aniversario. Puedes pedir que los borremos antes escribiendo a iglesiaalospiesdelrey@gmail.com.</p>
+              <p>Responsable: Iglesia A los Pies del Rey, Avenida de la Libertad, 166, 30007 Casillas (Murcia). Usamos tu nombre y tu contacto solo para avisarte cuando publiquemos el martes 8 del aniversario. No los compartimos con nadie y los borramos cuando termina el aniversario. Puedes pedir que los borremos antes escribiendo a iglesiaalospiesdelrey@gmail.com.</p>
             </details>
-          </div>
-          <label class="trampa" aria-hidden="true">No rellenes este campo <input name="web" tabindex="-1" autocomplete="off"></label>
-          <button class="btn btn-p enviar" type="submit">Enviar inscripción</button>
-          <p class="estado" role="status" aria-live="polite"></p>
-        </form>
+            <label class="trampa" aria-hidden="true">No rellenes este campo <input name="web" tabindex="-1" autocomplete="off"></label>
+            <button class="btn btn-p enviar" type="submit">Reservar aviso prioritario</button>
+            <p class="estado" role="status" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="seccion oscura hoja" id="llegar" aria-labelledby="t-llegar" style="z-index:6">
+  <!-- Sede -->
+  <section class="seccion oscura hoja" id="sede" aria-labelledby="t-sede" style="z-index:8">
     <div class="wrap">
       <div class="llegar vidrio revela">
         <img src="img/templo-duotono.jpg" width="1080" height="1350" loading="lazy" alt="El templo de A los Pies del Rey durante una reunión">
         <div class="txt">
-          <h2 id="t-llegar">Cómo llegar</h2>
+          <p class="ante">Sede del aniversario</p>
+          <h2 id="t-sede">A los Pies del Rey Murcia-Casillas</h2>
           <address>Avenida de la Libertad, 166<br>30007 Casillas, Murcia</address>
-          <div class="ctas">
+          <p>Entrada libre hasta completar aforo en todas las jornadas.</p>
+          <div class="ctas" style="margin-top:24px">
             <a class="btn btn-p" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20de%20la%20Libertad%20166%2C%2030007%20Casillas%2C%20Murcia" target="_blank" rel="noopener">Abrir en Google Maps <svg class="i" aria-hidden="true"><use href="#externo"/></svg></a>
             <a class="btn btn-s" href="https://wa.me/34676330274" target="_blank" rel="noopener">Escríbenos</a>
           </div>
@@ -502,15 +559,16 @@ form{display:grid;gap:20px}
 
 <footer class="pie">
   <div class="wrap">
-    <p>A los Pies del Rey, Murcia-Casillas. 1998–2026. Siempre, una nueva historia.</p>
+    <p>A los Pies del Rey Murcia-Casillas. 1998–2026. Siempre, una nueva historia.</p>
     <nav aria-label="Redes"><a href="https://www.instagram.com/alospiesdelrey_murcia/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/34676330274" target="_blank" rel="noopener">WhatsApp</a></nav>
   </div>
 </footer>
 
 <a class="wa vidrio" href="https://wa.me/34676330274" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="i" aria-hidden="true"><use href="#charla"/></svg><span>WhatsApp</span></a>
+<p class="aviso-copia" id="aviso-copia" role="status" aria-live="polite"></p>
 
 <script type="module">
-/* Hechos 28: las páginas de la Biblia se convierten en el 28 al bajar. Si algo falla, se queda la imagen final y la portada vuelve a su altura normal. */
+/* Las páginas de la Biblia se convierten en el 28 al bajar. Si algo falla, se queda la imagen final y la portada vuelve a su altura normal. */
 import { hechos28 } from './js/hechos28.js';
 try {
   hechos28(document.getElementById('lienzo28'), { total: 59, quieto: !document.documentElement.classList.contains('anima') });
@@ -518,77 +576,135 @@ try {
 } catch (e) { document.documentElement.classList.remove('anima'); }
 </script>
 <script>
-/* Dirección del Apps Script que guarda las inscripciones en una hoja de Google.
+/* Dirección del Apps Script que guarda los avisos en una hoja de Google.
    Mientras esté vacía, el formulario funciona en modo prueba y no envía nada. */
 const ENDPOINT = '';
 
 const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const form = document.getElementById('formulario');
-
-/* ── Pestañas de los días: el panel entra como una página que se pasa ── */
-const tabs = [...document.querySelectorAll('.dia')];
-const paneles = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
-function elegir(i, foco) {
-  tabs.forEach((t, k) => {
-    const activo = k === i;
-    t.setAttribute('aria-selected', activo);
-    t.tabIndex = activo ? 0 : -1;
-    paneles[k].hidden = !activo;
-  });
-  if (foco) tabs[i].focus();
-  if (!quieto && paneles[i].animate) {
-    paneles[i].animate(
-      [{ transform: 'perspective(1600px) rotateY(24deg)', opacity: 0 }, { transform: 'perspective(1600px) rotateY(0deg)', opacity: 1 }],
-      { duration: 560, easing: 'cubic-bezier(.22,.8,.2,1)' }
-    );
-  }
-}
-tabs.forEach((t, i) => {
-  t.addEventListener('click', () => elegir(i));
-  t.addEventListener('keydown', e => {
-    const mov = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
-    if (mov) { e.preventDefault(); elegir((i + mov + tabs.length) % tabs.length, true); }
-    if (e.key === 'Home') { e.preventDefault(); elegir(0, true); }
-    if (e.key === 'End') { e.preventDefault(); elegir(tabs.length - 1, true); }
-  });
-});
-paneles.forEach((p, k) => { p.hidden = k !== 0; });
-
-/* ── Botones "Apúntate": marcan la actividad y bajan al formulario ── */
-document.querySelectorAll('[data-actividad]').forEach(b => b.addEventListener('click', e => {
-  e.preventDefault();
-  form.elements[b.dataset.actividad].checked = true;
-  document.getElementById('inscripcion').scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
-  setTimeout(() => document.getElementById('nombre').focus({ preventScroll: true }), quieto ? 0 : 900);
-}));
+const NOCHE = new Date('2026-12-07T20:00:00+01:00');
 
 /* ── Aparecer al llegar ── */
 if (!quieto && 'IntersectionObserver' in window) {
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('.revela').forEach(el => io.observe(el));
 } else {
   document.querySelectorAll('.revela').forEach(el => el.classList.add('visto'));
 }
 
-/* ── Formulario ── */
+/* ── El 28 de la historia cuenta desde cero cuando aparece ── */
+document.querySelectorAll('[data-cuenta]').forEach(el => {
+  if (quieto) return;
+  const fin = +el.dataset.cuenta;
+  const io = new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting) return;
+    io.disconnect();
+    const t0 = performance.now(), dura = 1400;
+    (function paso(t) {
+      const k = Math.min(1, (t - t0) / dura), v = Math.round(fin * (1 - Math.pow(1 - k, 3)));
+      el.textContent = v;
+      if (k < 1) requestAnimationFrame(paso);
+    })(t0);
+  }, { threshold: .6 });
+  io.observe(el);
+});
+
+/* ── La línea de la semana se dibuja con el scroll y enciende cada día ── */
+(() => {
+  const linea = document.getElementById('linea-dias');
+  const nodos = [...linea.querySelectorAll('.nodo')];
+  const avance = linea.querySelector('.avance');
+  const pintar = () => {
+    const r = linea.getBoundingClientRect(), vh = window.innerHeight;
+    const p = quieto ? 1 : Math.min(1, Math.max(0, (vh * .92 - r.top) / (vh * .55)));
+    avance.style.setProperty('--p', p);
+    nodos.forEach(n => n.classList.toggle('on', p >= +n.dataset.en));
+  };
+  pintar();
+  window.addEventListener('scroll', pintar, { passive: true });
+  window.addEventListener('resize', pintar);
+})();
+
+/* ── Cuenta atrás hasta la Noche Juvenil ── */
+(() => {
+  const caja = document.getElementById('cuenta');
+  const u = k => caja.querySelector(`[data-u="${k}"]`);
+  const dos = n => String(n).padStart(2, '0');
+  let antes = {};
+  function tic() {
+    const falta = NOCHE - new Date();
+    if (falta <= 0) {
+      caja.classList.add('fin');
+      caja.innerHTML = '<p class="chip vivo"><i></i>' + (falta > -4 * 3600e3 ? 'La Noche Juvenil está en marcha' : 'Gracias por venir a la Noche Juvenil') + '</p>';
+      return;
+    }
+    const v = { d: Math.floor(falta / 864e5), h: Math.floor(falta / 36e5) % 24, m: Math.floor(falta / 6e4) % 60, s: Math.floor(falta / 1e3) % 60 };
+    for (const k in v) {
+      const el = u(k), txt = dos(v[k]);
+      if (el.textContent !== txt) {
+        el.textContent = txt;
+        if (!quieto && antes[k] !== undefined) { el.classList.remove('tic'); void el.offsetWidth; el.classList.add('tic'); }
+      }
+    }
+    antes = v;
+    setTimeout(tic, 1000 - (Date.now() % 1000));
+  }
+  tic();
+})();
+
+/* ── Aviso corto en pantalla ── */
+function avisar(texto) {
+  const a = document.getElementById('aviso-copia');
+  a.textContent = texto; a.classList.add('ver');
+  clearTimeout(avisar.t); avisar.t = setTimeout(() => a.classList.remove('ver'), 2600);
+}
+
+/* ── Añadir al calendario (.ics para iPhone, Android y Outlook) ── */
+document.getElementById('calendario').addEventListener('click', () => {
+  const ics = [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//A los Pies del Rey//Aniversario 28//ES', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'BEGIN:VEVENT', 'UID:noche-juvenil-2026-12-07@alospiesdelrey.org', 'DTSTAMP:20261126T120000Z',
+    'DTSTART:20261207T190000Z', 'DTEND:20261207T210000Z',
+    'SUMMARY:Noche Juvenil · Aniversario 28 · A los Pies del Rey',
+    'DESCRIPTION:Con Itiel Arroyo y Enoc Parra. Puertas 19:30h. Entrada libre.',
+    'LOCATION:A los Pies del Rey\\, Avenida de la Libertad 166\\, 30007 Casillas\\, Murcia',
+    'BEGIN:VALARM', 'TRIGGER:-PT3H', 'ACTION:DISPLAY', 'DESCRIPTION:Noche Juvenil hoy a las 20:00h', 'END:VALARM',
+    'END:VEVENT', 'END:VCALENDAR'
+  ].join('\r\n');
+  const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+  const a = Object.assign(document.createElement('a'), { href: url, download: 'noche-juvenil-apr28.ics' });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+  avisar('Evento descargado: ábrelo para añadirlo a tu calendario.');
+});
+
+/* ── Invitar a un amigo (compartir del móvil o WhatsApp) ── */
+document.getElementById('invitar').addEventListener('click', async () => {
+  const texto = 'Lunes 7 de diciembre, 20:00h: Noche Juvenil en A los Pies del Rey (Murcia-Casillas), con Itiel Arroyo y Enoc Parra. Entrada libre. ¿Vienes?';
+  const url = location.href.split('#')[0] + '#lunes-7';
+  if (navigator.share) {
+    try { await navigator.share({ title: 'Noche Juvenil · Aniversario 28', text: texto, url }); } catch (e) { /* cancelado */ }
+  } else {
+    window.open('https://wa.me/?text=' + encodeURIComponent(texto + ' ' + url), '_blank', 'noopener');
+  }
+});
+
+/* ── Formulario: aviso del martes 8 ── */
+const form = document.getElementById('formulario');
 const msj = {
-  nombre: 'Escribe tu nombre y apellidos.',
-  telefono: 'Escribe un teléfono de al menos 9 cifras.',
-  correo: 'Revisa el correo: falta algo, como la @.',
-  actividad: 'Marca el taller, la salida o las dos.',
+  nombre: 'Escribe tu nombre.',
+  contacto: 'Escribe un correo, un WhatsApp o tu @instagram.',
   consentimiento: 'Necesitamos tu permiso para guardar estos datos.'
 };
 function revisar() {
   const f = form.elements, fallos = {};
-  if (f.nombre.value.trim().length < 3) fallos.nombre = msj.nombre;
-  if (f.telefono.value.replace(/\D/g, '').length < 9) fallos.telefono = msj.telefono;
-  if (f.correo.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.correo.value.trim())) fallos.correo = msj.correo;
-  if (!f.taller.checked && !f.salida.checked) fallos.actividad = msj.actividad;
+  if (f.nombre.value.trim().length < 2) fallos.nombre = msj.nombre;
+  const c = f.contacto.value.trim();
+  const valido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c) || c.replace(/\D/g, '').length >= 9 || /^@[\w.]{2,}$/.test(c);
+  if (!valido) fallos.contacto = msj.contacto;
   if (!f.consentimiento.checked) fallos.consentimiento = msj.consentimiento;
-  ['nombre', 'telefono', 'correo', 'actividad', 'consentimiento'].forEach(k => {
+  ['nombre', 'contacto', 'consentimiento'].forEach(k => {
     document.getElementById('e-' + k).textContent = fallos[k] || '';
-    const campo = f[k === 'actividad' ? 'taller' : k];
-    if (campo) campo.setAttribute('aria-invalid', fallos[k] ? 'true' : 'false');
+    f[k].setAttribute('aria-invalid', fallos[k] ? 'true' : 'false');
   });
   return fallos;
 }
@@ -596,25 +712,20 @@ form.addEventListener('submit', async e => {
   e.preventDefault();
   const estado = form.querySelector('.estado');
   estado.textContent = '';
-  const fallos = revisar();
-  const primero = Object.keys(fallos)[0];
-  if (primero) { form.elements[primero === 'actividad' ? 'taller' : primero].focus(); return; }
+  const primero = Object.keys(revisar())[0];
+  if (primero) { form.elements[primero].focus(); return; }
   if (form.elements.web.value) return;
   const f = form.elements;
-  const datos = {
-    nombre: f.nombre.value.trim(), telefono: f.telefono.value.trim(), correo: f.correo.value.trim(),
-    taller: f.taller.checked ? 'si' : '', salida: f.salida.checked ? 'si' : '', consentimiento: 'si'
-  };
+  const datos = { formulario: 'aviso-martes-8', nombre: f.nombre.value.trim(), contacto: f.contacto.value.trim(), consentimiento: 'si' };
   if (!ENDPOINT) { estado.textContent = 'Formulario de prueba: todavía no envía los datos.'; return; }
   const boton = form.querySelector('.enviar');
   boton.disabled = true; boton.textContent = 'Enviando…';
   try {
     await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(datos) });
-    const actividades = [datos.taller && 'el taller del viernes', datos.salida && 'la salida del domingo'].filter(Boolean).join(' y ');
-    form.parentElement.innerHTML = `<div class="hecho" tabindex="-1"><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tic"/></svg></span><h3>Inscripción enviada</h3><p>Te hemos apuntado a ${actividades}. ¡Nos vemos en A los Pies del Rey!</p></div>`;
+    form.parentElement.innerHTML = '<div class="hecho" tabindex="-1"><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tic"/></svg></span><h4>Aviso reservado</h4><p>Te avisaremos en cuanto abramos el martes 8.</p></div>';
     document.querySelector('.hecho').focus();
   } catch {
-    boton.disabled = false; boton.textContent = 'Enviar inscripción';
+    boton.disabled = false; boton.textContent = 'Reservar aviso prioritario';
     estado.textContent = 'No se ha podido enviar. Revisa la conexión y vuelve a intentarlo.';
   }
 });
