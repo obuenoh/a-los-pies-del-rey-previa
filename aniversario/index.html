@@ -14,9 +14,9 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1 0.2 34 32'%3E%3Crect x='-1' y='0.2' width='34' height='32' rx='7' fill='%23120B07'/%3E%3Cpath d='M0,22.6 L10,12.75 L15.1,17.9 M5.75,17 L10,14.95 L15.1,17.9 M11.25,14 L15.5,9.75 L23.6,17.9 M11.1,13.85 L15.5,12.6 L20.2,14.45 M10.4,22.6 L16.8,16.2 L23.2,22.6 M5.3,22.6 L10.7,17.2 L13.25,19.75 M21.05,20.45 L25.4,16.1 L31.9,22.6' fill='none' stroke='%23ECC198' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="modulepreload" href="js/papel28.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin>
-<script>document.documentElement.classList.add('js')</script>
+<link rel="modulepreload" href="js/cruz28.js">
+<link rel="preload" as="image" href="img/rollos-28.webp" type="image/webp">
+<script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anima')</script>
 <style>
 :root{
   --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
@@ -31,7 +31,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
-body{font-family:var(--font);background:var(--bg);color:var(--tx);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:var(--font);background:var(--bg);color:var(--tx);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
@@ -74,20 +74,30 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .nav .btn{min-height:42px;padding:0 20px;font-size:14px}
 
 /* ── Portada ── */
-.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 64px}
+.hero-fijo{min-height:100svh;display:flex;align-items:center;padding:120px 0 64px}
+.anima .hero{height:250svh}
+.anima .hero-fijo{position:sticky;top:0;height:100svh;min-height:0;padding:96px 0 32px}
 .hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;border:1px solid var(--linea);background:rgba(255,240,225,.05);font-size:13.5px;font-weight:500;color:var(--tx2)}
-.pill i{width:8px;height:8px;border-radius:50%;background:var(--luz);box-shadow:0 0 0 4px rgba(236,193,152,.18)}
-.hero h1{font-size:clamp(44px,6.2vw,92px);line-height:1.02;font-weight:500;letter-spacing:-.04em;margin-top:26px;max-width:12ch}
+.hero .wrap > :first-child{position:relative;z-index:2}
+.visual{z-index:1}
+.hero h1{font-size:clamp(44px,6.2vw,92px);line-height:1.02;font-weight:500;letter-spacing:-.04em;max-width:12ch}
 .lead{font-size:clamp(17px,1.4vw,20px);color:var(--tx2);max-width:46ch;margin-top:26px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .visual{position:relative;justify-self:center;width:min(100%,520px)}
-.visual .halo{position:absolute;inset:8% 4% 18%;border-radius:50%;background:radial-gradient(closest-side,rgba(236,193,152,.32),rgba(174,102,43,.16) 55%,transparent);filter:blur(10px)}
 .visual img{position:relative;width:100%;max-height:70svh;object-fit:contain}
-.lienzo{display:none;position:relative;width:100%;aspect-ratio:26/30;max-height:72svh}
-.lienzo canvas{display:block;width:100%!important;height:100%!important}
-.con-3d .lienzo{display:block}
-.con-3d .respaldo{display:none}
+.lienzo{display:none;position:relative;width:min(100%,calc(80svh * .77));aspect-ratio:1000/1300;margin-inline:auto}
+.con-cruz .lienzo{display:block}
+.con-cruz .respaldo{display:none}
+/* La cruz y las 28 hojas (escenario de 1000 × 1300 escalado por JS) */
+.escena28{position:absolute;left:0;top:0;width:1000px;height:1300px;transform-origin:0 0;perspective:1400px;perspective-origin:500px 221px}
+.escena28 > *{position:absolute}
+.halo28{left:30px;top:-249px;width:940px;height:940px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,226,190,.4),rgba(236,160,90,.14) 50%,transparent);transform:translateZ(-400px);z-index:4600}
+.cruz28{inset:0;transform:translateZ(-260px);z-index:4740}
+.cruz28 i{position:absolute;background:#FFF6EA;border-radius:3px;box-shadow:0 0 6px #fff,0 0 22px rgba(255,236,214,.95),0 0 60px rgba(255,214,170,.7),0 0 150px rgba(236,193,152,.45)}
+.cruz28 .v{left:489px;top:40px;width:22px;height:760px}
+.cruz28 .h{left:250px;top:210px;width:500px;height:22px}
+.hoja28{left:0;top:0;width:120px;height:160px;border-radius:2px;background:linear-gradient(155deg,#EBCBA6,#C79C70 60%,#A97E55);box-shadow:inset 0 0 0 1px rgba(255,236,214,.35),0 10px 30px rgba(0,0,0,.35);opacity:0}
+.tira28{background-repeat:no-repeat;opacity:0;will-change:transform}
 
 /* Entrada de la portada */
 .js .entra{animation:entra 1s var(--ease) both;animation-delay:var(--d,0s)}
@@ -203,12 +213,16 @@ form{display:grid;gap:20px}
 /* ── Móvil ── */
 @media (max-width:980px){
   .nav nav{display:none}
-  .hero{padding-top:104px;min-height:auto}
-  .hero .wrap{grid-template-columns:1fr;gap:28px}
-  .hero h1{max-width:13ch}
-  .visual{width:min(78vw,380px)}
+  .hero-fijo{padding-top:104px;min-height:auto}
+  .anima .hero{height:230svh}
+  .anima .hero-fijo{padding:86px 0 12px;align-items:flex-start}
+  .hero .wrap{grid-template-columns:1fr;gap:18px}
+  .hero h1{max-width:13ch;font-size:clamp(36px,10vw,56px)}
+  .lead{font-size:16px;margin-top:14px}
+  .ctas{margin-top:20px}
+  .visual{width:min(86vw,400px)}
   .visual img{max-height:46svh}
-  .lienzo{max-height:50svh}
+  .lienzo{width:min(100%,max(210px,calc((100svh - 450px) * .77)))}
             .programa{grid-template-columns:1fr}
   .dias{grid-template-columns:repeat(3,1fr);padding:6px;border-radius:20px}
   .dia{flex-direction:column;align-items:flex-start;gap:2px;padding:12px 12px;white-space:nowrap}
@@ -234,7 +248,7 @@ form{display:grid;gap:20px}
     }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .orbe,  .js .entra,.js .entra-v{animation:none}
+  .orbe,.js .entra,.js .entra-v{animation:none}
   .js .revela{opacity:1;transform:none;transition:none}
 }
 </style>
@@ -261,11 +275,11 @@ form{display:grid;gap:20px}
 </header>
 
 <main>
-  <section class="hero" id="inicio">
+  <section class="hero" id="inicio" data-recorrido>
+    <div class="hero-fijo">
     <div class="wrap">
       <div>
-        <p class="pill entra" style="--d:.05s"><i></i>Aniversario APR 28</p>
-        <h1 class="entra" style="--d:.15s">28 años de ministerio. <span class="luz">Comenzamos Hechos 29.</span></h1>
+        <h1 class="entra" style="--d:.1s">28 años de ministerio. <span class="luz">Comenzamos Hechos 29.</span></h1>
         <p class="lead entra" style="--d:.3s">Del 4 al 6 de diciembre celebramos el aniversario de A los Pies del Rey con Jacob Bock e Itiel Arroyo.</p>
         <div class="ctas entra" style="--d:.42s">
           <a class="btn btn-p" href="#programa">Ver el programa <svg class="i" aria-hidden="true"><use href="#baja"/></svg></a>
@@ -273,10 +287,10 @@ form{display:grid;gap:20px}
         </div>
       </div>
       <div class="visual entra-v">
-        <div class="halo"></div>
-        <div class="lienzo" id="lienzo28" role="img" aria-label="El número 28 formado con hojas de papel kraft que se levantan y se enrollan"></div>
+        <div class="lienzo" id="lienzo28" role="img" aria-label="Una cruz de luz. Al bajar, 28 hojas de papel pasan por ella y forman a sus pies el 28 de la campaña APR 28"></div>
         <img class="respaldo" src="img/rollos-28.webp" width="1100" height="1261" alt="El número 28 formado con rollos de papel kraft, la imagen de la campaña APR 28">
       </div>
+    </div>
     </div>
   </section>
 
@@ -422,16 +436,12 @@ form{display:grid;gap:20px}
 <a class="wa vidrio" href="https://wa.me/34676330274" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="i" aria-hidden="true"><use href="#charla"/></svg><span>WhatsApp</span></a>
 
 <script type="module">
-/* El 28 en 3D. Si el navegador no tiene WebGL o la librería no carga, se queda la imagen. */
-import { papel28 } from './js/papel28.js';
-const visual = document.querySelector('.visual');
-const prueba = document.createElement('canvas');
-if (prueba.getContext('webgl2') || prueba.getContext('webgl')) {
-  try {
-    papel28(document.getElementById('lienzo28'), { quieto: matchMedia('(prefers-reduced-motion: reduce)').matches });
-    visual.classList.add('con-3d');
-  } catch (e) { visual.classList.remove('con-3d'); }
-}
+/* La cruz y las 28 hojas. Si algo falla, se queda la imagen del 28 y la portada vuelve a su altura normal. */
+import { cruz28 } from './js/cruz28.js';
+try {
+  cruz28(document.getElementById('lienzo28'), { imagen: 'img/rollos-28.webp', quieto: !document.documentElement.classList.contains('anima') });
+  document.querySelector('.visual').classList.add('con-cruz');
+} catch (e) { document.documentElement.classList.remove('anima'); }
 </script>
 <script>
 /* Dirección del Apps Script que guarda las inscripciones en una hoja de Google.
