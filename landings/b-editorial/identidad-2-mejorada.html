@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A los Pies del Rey · Iglesia cristiana en Murcia</title>
+<meta name="description" content="Iglesia cristiana en Casillas, Murcia, desde 1998. Te esperamos los domingos a las 11:00 y los miércoles a las 20:00.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@200..600&family=Hanken+Grotesk:wght@400..600&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --fondo:#F6F1EA; --fondo2:#ECE2D4; --texto:#1C1410; --suave:#7E634D; --acento:#A4561F; --sobre-acento:#F6F1EA;
+  --oscuro:#3A1C0A; --sobre-oscuro:#F6F1EA; --suave-oscuro:#CDBBA6; --acento-oscuro:#DCC4A6;
+  --linea:rgba(28,20,16,.14); --linea-fuerte:rgba(28,20,16,.32); --linea-oscura:rgba(220,196,166,.3);
+  --titulo:'Kalnia',Georgia,serif; --cuerpo:'Hanken Grotesk',system-ui,sans-serif; --dato:'DM Mono',monospace;
+  --peso:300; --ls:-.005em; --em:normal; --peso-firma:400; --ls-firma:0em; --radio:2px;
+  --filtro:grayscale(.8) sepia(.3) contrast(1.04);
+  --lado:clamp(22px,4vw,64px);
+  --expo:cubic-bezier(.87,0,.13,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--fondo);color:var(--texto);font:400 17px/1.7 var(--cuerpo);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:2px solid var(--acento);outline-offset:4px}
+.foto{filter:var(--filtro)}
+.t{font-family:var(--titulo);font-weight:var(--peso);letter-spacing:var(--ls);line-height:.95}
+.t em{font-style:var(--em);color:var(--acento)}
+.oscuro .t em{color:var(--acento-oscuro)}
+.d{font-family:var(--dato)}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:var(--radio);text-decoration:none;font-size:15px;letter-spacing:.01em;border:1px solid var(--texto);transition:background .35s,color .35s,border-color .35s}
+.boton:hover{background:var(--texto);color:var(--fondo)}
+.boton.lleno{background:var(--acento);border-color:var(--acento);color:var(--sobre-acento)}
+.boton.lleno:hover{background:var(--texto);border-color:var(--texto);color:var(--fondo)}
+.oscuro .boton{border-color:var(--sobre-oscuro)}
+.oscuro .boton:hover{background:var(--sobre-oscuro);color:var(--oscuro)}
+.mascara{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.mascara>span{display:inline-block}
+.js .cortina{clip-path:inset(100% 0 0 0)}
+
+/* cabecera */
+.cab{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px var(--lado);background:color-mix(in srgb,var(--fondo) 90%,transparent);backdrop-filter:blur(10px);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cab.oculta{transform:translateY(-105%)}
+.firma{display:flex;align-items:center;gap:14px;text-decoration:none}
+.firma svg{height:28px;width:auto}
+.firma span{font-family:var(--titulo);font-size:20px;letter-spacing:var(--ls-firma);font-weight:var(--peso-firma);white-space:nowrap}
+.cab nav{display:flex;gap:32px;font-size:14.5px}
+.cab nav a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s var(--expo)}
+.cab nav a:hover{background-size:100% 1px}
+.cab .boton{padding:11px 20px;font-size:14px}
+.corto{display:none}
+
+/* portada */
+.portada{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:7vh var(--lado) 0;min-height:calc(100svh - 80px)}
+.portada .texto{grid-column:1/8;align-self:end;padding-bottom:6vh}
+.portada h1{font-size:clamp(58px,8vw,148px)}
+.portada .sub{margin-top:32px;max-width:38ch;color:var(--suave);font-size:18px}
+.portada .acciones{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.collage{grid-column:8/13;position:relative;align-self:stretch;min-height:74vh}
+.collage .grande{position:absolute;inset:0 0 6vh 8%;overflow:hidden}
+.collage .chica{position:absolute;left:-14%;bottom:0;width:48%;height:34%;overflow:hidden;box-shadow:0 0 0 10px var(--fondo)}
+.datos-linea{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;gap:12px 48px;padding:22px 0 26px;font-size:15px;color:var(--suave);margin-top:2vh}
+.datos-linea::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--texto);transform-origin:left;transform:scaleX(var(--trazo,1))}
+.datos-linea b{color:var(--texto);font-weight:500}
+
+/* bienvenida */
+.bienvenida{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:22vh var(--lado) 18vh;align-items:end}
+.bienvenida .grande-texto{grid-column:1/9;font-family:var(--titulo);font-weight:var(--peso);letter-spacing:var(--ls);font-size:clamp(34px,3.9vw,62px);line-height:1.14}
+.bienvenida figure{grid-column:10/13;height:46vh;overflow:hidden}
+.bienvenida .pie-foto{grid-column:10/13;font-size:13px;color:var(--suave);margin-top:-12px}
+
+/* lo que vas a encontrar */
+.encontrar{padding:6vh var(--lado) 20vh}
+.encontrar .cabeza{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-bottom:10vh}
+.encontrar h2{grid-column:1/8;font-size:clamp(46px,5.6vw,98px)}
+.encontrar .cabeza p{grid-column:8/12;align-self:end;color:var(--suave)}
+.rejilla{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
+.pieza figure{overflow:hidden}
+.pieza h3{font-family:var(--titulo);font-weight:var(--peso);letter-spacing:var(--ls);font-size:clamp(32px,3vw,48px);margin-top:22px;line-height:1}
+.pieza p{color:var(--suave);margin-top:8px;max-width:32ch}
+.p1{grid-column:1/6}.p1 figure{height:76vh}
+.p2{grid-column:7/13;margin-top:16vh}.p2 figure{height:52vh}
+.p3{grid-column:7/11;margin-top:10vh}.p3 figure{height:44vh}
+
+/* adoración (sección oscura) */
+.oscuro{background:var(--oscuro);color:var(--sobre-oscuro)}
+.adoracion{padding:18vh 0 0}
+.enoc{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:0 var(--lado);align-items:center}
+.enoc figure{grid-column:1/7;height:min(90vh,860px);overflow:hidden;position:relative}
+.enoc figcaption{position:absolute;left:18px;bottom:14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#fff;opacity:.75}
+.enoc .info{grid-column:8/13}
+.enoc .rol{font-size:14px;color:var(--acento-oscuro)}
+.enoc h2{font-size:clamp(68px,8.6vw,150px);margin:16px 0 28px}
+.enoc p{color:var(--suave-oscuro);max-width:38ch}
+.lista{list-style:none;margin-top:42px}
+.lista li{position:relative;display:flex;justify-content:space-between;align-items:baseline;padding:18px 0}
+.lista li::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--linea-oscura);transform-origin:left;transform:scaleX(var(--l,1))}
+.lista b{font-family:var(--titulo);font-weight:var(--peso);letter-spacing:var(--ls);font-size:clamp(24px,2.2vw,32px)}
+.lista span{font-size:13px;color:var(--suave-oscuro)}
+.enoc .boton{margin-top:36px}
+.tira{margin-top:20vh;overflow:hidden;padding-bottom:18vh}
+.tira .riel{display:flex;gap:20px;width:max-content;padding-left:var(--lado)}
+.tira figure{width:clamp(260px,26vw,420px);height:clamp(320px,34vw,540px);overflow:hidden;flex:none}
+.tira figure:nth-child(even){margin-top:10vh}
+.versiculo{padding:0 var(--lado) 22vh;text-align:center}
+.versiculo p{font-size:clamp(50px,7vw,124px)}
+.versiculo cite{display:block;margin-top:24px;font-style:normal;font-size:14px;color:var(--suave-oscuro)}
+
+/* horarios */
+.horarios{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:20vh var(--lado) 16vh}
+.horarios .izq{grid-column:1/7}
+.horarios h2{font-size:clamp(50px,5.8vw,104px)}
+.horarios .nota{margin-top:26px;color:var(--suave);max-width:30ch}
+.horarios .der{grid-column:7/13}
+.fila{position:relative;display:grid;grid-template-columns:1fr auto;align-items:baseline;padding:26px 0}
+.fila::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--linea-fuerte);transform-origin:left;transform:scaleX(var(--l,1))}
+.fila:first-child::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--linea-fuerte);transform-origin:left;transform:scaleX(var(--l,1))}
+.fila b{font-family:var(--titulo);font-weight:var(--peso);letter-spacing:var(--ls);font-size:clamp(34px,3.6vw,58px);line-height:1}
+.fila .hora{font-size:clamp(22px,2vw,30px)}
+.fila small{grid-column:1/-1;color:var(--suave);font-size:14px}
+.llegar{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.llegar p{width:100%;color:var(--suave);margin-bottom:6px}
+
+/* pie */
+.pie{background:var(--fondo2);padding:12vh var(--lado) 44px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.pie .marca{display:flex;align-items:center;gap:20px}
+.pie .marca svg{height:58px;width:auto}
+.pie .marca span{font-family:var(--titulo);font-weight:var(--peso);letter-spacing:var(--ls);font-size:clamp(34px,4vw,60px);line-height:1}
+.pie .lema{margin-top:16px;color:var(--suave)}
+.pie ul{list-style:none;display:flex;gap:26px;font-size:14px}
+.pie small{grid-column:1/-1;padding-top:26px;border-top:1px solid var(--linea);color:var(--suave);font-size:12.5px}
+
+@media (max-width:900px){
+  .cab{padding:14px var(--lado)}
+  .cab nav{display:none}
+  .firma svg{height:22px}.firma span{font-size:16px}
+  .cab .boton{padding:9px 15px;font-size:13px}
+  .largo{display:none}.corto{display:inline}
+  .portada,.bienvenida,.encontrar .cabeza,.rejilla,.enoc,.horarios{grid-template-columns:1fr}
+  .portada>*,.bienvenida>*,.encontrar .cabeza>*,.rejilla>*,.enoc>*,.horarios>*{grid-column:1/-1!important}
+  .collage{min-height:64vh;order:-1}
+  .collage .chica{left:0;width:44%;height:30%}
+  .portada .texto{padding-bottom:0}
+  .bienvenida figure{height:50vh}
+  .p1 figure,.p2 figure,.p3 figure{height:56vh}
+  .p2,.p3{margin-top:0}
+  .enoc figure{height:70vh}
+  .pie{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.js .cortina{clip-path:none}}
+</style>
+</head>
+<body>
+<header class="cab">
+  <a class="firma" href="#inicio" aria-label="A los Pies del Rey, inicio"><svg viewBox="0 9 32 17.4" fill="none" stroke="currentColor" stroke-width="1.05" aria-hidden="true"><path d="M0,22.6 L10,12.75 L15.1,17.9"/><path d="M5.75,17 L10,14.95 L15.1,17.9"/><path d="M11.25,14 L15.5,9.75 L23.6,17.9"/><path d="M11.1,13.85 L15.5,12.6 L20.2,14.45"/><path d="M10.4,22.6 L16.8,16.2 L23.2,22.6"/><path d="M5.3,22.6 L10.7,17.2 L13.25,19.75"/><path d="M21.05,20.45 L25.4,16.1 L31.9,22.6"/><path d="M0,25.6 H32"/></svg><span>A los Pies del Rey</span></a>
+  <nav aria-label="Principal"><a href="#encontrar">Tu primera visita</a><a href="#adoracion">Adoración</a><a href="#horarios">Horarios</a></nav>
+  <a class="boton lleno" href="#horarios"><span class="largo">Planifica tu visita</span><span class="corto">Visítanos</span></a>
+</header>
+
+<main id="inicio">
+  <section class="portada">
+    <div class="texto">
+      <h1 class="t"><span class="mascara"><span>Una casa</span></span><span class="mascara"><span><em>para adorar.</em></span></span></h1>
+      <p class="sub">Somos una iglesia cristiana en Casillas, Murcia. Desde 1998, una familia que se reúne a los pies del Rey.</p>
+      <div class="acciones"><a class="boton lleno" href="#horarios">Planifica tu visita</a><a class="boton" href="#adoracion">Conócenos</a></div>
+    </div>
+    <div class="collage">
+      <figure class="grande cortina"><img class="foto" src="../../fotos/adoracion-voz.jpg" alt="Una mujer canta con las manos alzadas durante la alabanza"></figure>
+      <figure class="chica cortina"><img class="foto" src="../../fotos/manos.jpg" alt="Dos personas se dan la mano"></figure>
+    </div>
+    <div class="datos-linea"><span><b>Domingo</b> 11:00</span><span><b>Miércoles</b> 20:00</span><span><b>Jóvenes</b> viernes 21:00</span><span>Av. de la Libertad, 166, Casillas</span></div>
+  </section>
+
+  <section class="bienvenida" aria-label="Bienvenida">
+    <p class="grande-texto">Nos reunimos para adorar a Dios, escuchar su Palabra y vivir como familia. Si es tu primera vez, aquí tienes un sitio.</p>
+    <figure class="cortina"><img class="foto" src="../../fotos/equipo.jpg" alt="El equipo de la iglesia en el escenario" loading="lazy"></figure>
+    <p class="pie-foto">La familia de A los Pies del Rey.</p>
+  </section>
+
+  <section class="encontrar" id="encontrar" aria-labelledby="t-enc">
+    <div class="cabeza"><h2 class="t" id="t-enc"><span class="mascara"><span>Lo que vas a</span></span><span class="mascara"><span><em>encontrar</em></span></span></h2><p>Ven tal como estás. Esto es lo que vas a vivir en cualquiera de nuestras reuniones.</p></div>
+    <div class="rejilla">
+      <article class="pieza p1"><figure class="cortina"><img class="foto" src="../../fotos/manos-alzadas.jpg" alt="Manos alzadas durante la alabanza" loading="lazy"></figure><h3>Alabanza</h3><p>Cantamos juntos, con todo el corazón.</p></article>
+      <article class="pieza p2"><figure class="cortina"><img class="foto" src="../../fotos/predicacion.jpg" alt="Predicación de la Palabra" loading="lazy"></figure><h3>La Palabra</h3><p>La Biblia, explicada para la vida de cada día.</p></article>
+      <article class="pieza p3"><figure class="cortina"><img class="foto" src="../../fotos/jovenes.jpg" alt="Jóvenes de la iglesia" loading="lazy"></figure><h3>Familia</h3><p>Niños, jóvenes y mayores. Con espacio para los pequeños, APR Kids, y para los jóvenes, Activados.</p></article>
+    </div>
+  </section>
+
+  <section class="oscuro adoracion" id="adoracion" aria-labelledby="t-enoc">
+    <div class="enoc">
+      <figure class="cortina"><img class="foto" src="../../fotos/enoc-provisional.jpg" alt="Enoc Parra ministrando la alabanza"><figcaption>Foto provisional</figcaption></figure>
+      <div class="info">
+        <span class="rol">Ministerio de alabanza</span>
+        <h2 class="t" id="t-enoc"><span class="mascara"><span>Enoc</span></span><span class="mascara"><span>Parra</span></span></h2>
+        <p>La alabanza y la adoración son el corazón de cada reunión. Las canciones de APR Music nacen en esta casa.</p>
+        <ul class="lista"><li><b>Tumbas a jardines</b><span>APR Music</span></li><li><b>Fiel</b><span>APR Music</span></li><li><b>Solo a Ti</b><span>APR Music</span></li><li><b>El Canto de Nehemías</b><span>APR Music</span></li></ul>
+        <a class="boton" href="https://www.youtube.com/channel/UCse8ponRYN6yqg8m5-yS00w">Escuchar en YouTube</a>
+      </div>
+    </div>
+    <div class="tira" aria-hidden="true"><div class="riel">
+      <figure><img class="foto" src="../../fotos/adoracion-cruz.jpg" alt="" loading="lazy"></figure>
+      <figure><img class="foto" src="../../fotos/auditorio.jpg" alt="" loading="lazy"></figure>
+      <figure><img class="foto" src="../../fotos/congregacion.jpg" alt="" loading="lazy"></figure>
+      <figure><img class="foto" src="../../fotos/directo.jpg" alt="" loading="lazy"></figure>
+      <figure><img class="foto" src="../../fotos/adoracion-voz.jpg" alt="" loading="lazy"></figure>
+      <figure><img class="foto" src="../../fotos/manos-alzadas.jpg" alt="" loading="lazy"></figure>
+    </div></div>
+    <div class="versiculo"><p class="t"><span class="mascara"><span><em>En espíritu</em></span></span><span class="mascara"><span>y en verdad.</span></span></p><cite>Juan 4:24</cite></div>
+  </section>
+
+  <section class="horarios" id="horarios" aria-labelledby="t-hor">
+    <div class="izq"><h2 class="t" id="t-hor"><span class="mascara"><span>Te</span></span><span class="mascara"><span><em>esperamos</em></span></span></h2><p class="nota">Las reuniones tienen traducción en vivo.</p></div>
+    <div class="der">
+      <div class="fila"><b>Domingo</b><span class="hora d">11:00</span><small>Reunión</small></div>
+      <div class="fila"><b>Miércoles</b><span class="hora d">20:00</span><small>Reunión</small></div>
+      <div class="fila"><b>Viernes</b><span class="hora d">21:00</span><small>Jóvenes, Activados</small></div>
+      <div class="llegar"><p>Avenida de la Libertad, 166 · 30007 Casillas, Murcia</p><a class="boton lleno" href="https://www.google.com/maps/dir//Av.+Libertad,+166,+30007+Casillas,+Murcia">Cómo llegar</a><a class="boton" href="https://wa.me/34676330274">Escríbenos por WhatsApp</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div><div class="marca"><svg viewBox="0 9 32 17.4" fill="none" stroke="currentColor" stroke-width="1.05" aria-hidden="true"><path d="M0,22.6 L10,12.75 L15.1,17.9"/><path d="M5.75,17 L10,14.95 L15.1,17.9"/><path d="M11.25,14 L15.5,9.75 L23.6,17.9"/><path d="M11.1,13.85 L15.5,12.6 L20.2,14.45"/><path d="M10.4,22.6 L16.8,16.2 L23.2,22.6"/><path d="M5.3,22.6 L10.7,17.2 L13.25,19.75"/><path d="M21.05,20.45 L25.4,16.1 L31.9,22.6"/><path d="M0,25.6 H32"/></svg><span>A los Pies del Rey</span></div><p class="lema">Al pie del monte, cerca del Rey.</p></div>
+  <ul><li><a href="https://www.instagram.com/alospiesdelrey_murcia">Instagram</a></li><li><a href="https://www.youtube.com/channel/UCse8ponRYN6yqg8m5-yS00w">YouTube</a></li><li><a href="https://open.spotify.com/show/2f9vrgnDtAo9YXuZ6TiaUG">Spotify</a></li><li><a href="https://donacion.alospiesdelrey.com/">Donar</a></li></ul>
+  <small>© 2026 A los Pies del Rey · Iglesia cristiana en Casillas, Murcia</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cab = document.querySelector('.cab'); let ultimo = 0;
+addEventListener('scroll', () => { const y = scrollY; cab.classList.toggle('oculta', y > ultimo && y > 400); ultimo = y; }, { passive: true });
+const sinAnimar = () => document.querySelectorAll('.cortina').forEach(c => c.style.clipPath = 'none');
+if (quieto || !window.gsap) { sinAnimar(); }
+else {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  const lenis = new Lenis({ lerp: .08 });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); lenis.scrollTo(a.getAttribute('href'), { duration: 1.8, offset: -70 }); }));
+  const expo = 'expo.inOut';
+  const conST = (v, st) => (st ? { ...v, scrollTrigger: st } : v);
+  const abrir = (el, st, extra = {}) => {
+    gsap.fromTo(el, { clipPath: 'inset(100% 0% 0% 0%)' }, conST({ clipPath: 'inset(0% 0% 0% 0%)', duration: 1.7, ease: expo, ...extra }, st));
+    const img = el.querySelector('img'); if (img) gsap.fromTo(img, { scale: 1.32 }, conST({ scale: 1, duration: 2.4, ease: 'expo.out', ...extra }, st));
+  };
+  const subir = (sel, st, extra = {}) => gsap.from(sel, conST({ yPercent: 110, duration: 1.5, stagger: .12, ease: 'expo.out', ...extra }, st));
+
+  // portada: coreografía de entrada
+  abrir(document.querySelector('.collage .grande'), null, { delay: .1 });
+  abrir(document.querySelector('.collage .chica'), null, { delay: .75 });
+  subir('.portada h1 .mascara > span', null, { delay: .45 });
+  gsap.from('.portada .sub, .portada .acciones', { opacity: 0, y: 24, duration: 1.3, stagger: .12, ease: 'power3.out', delay: 1.05 });
+  gsap.fromTo('.datos-linea', { '--trazo': 0 }, { '--trazo': 1, duration: 1.6, ease: expo, delay: 1.1 });
+  gsap.from('.datos-linea span', { opacity: 0, y: 12, duration: 1, stagger: .08, delay: 1.6 });
+  gsap.from('.cab', { opacity: 0, duration: 1, delay: .2 });
+  gsap.to('.collage .grande img', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.portada', start: 'top top', end: 'bottom top', scrub: true } });
+
+  // textos grandes: líneas que suben desde su máscara
+  document.fonts.ready.then(() => {
+    const s = SplitText.create('.bienvenida .grande-texto', { type: 'lines', mask: 'lines' });
+    gsap.from(s.lines, { yPercent: 105, duration: 1.4, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: '.bienvenida', start: 'top 72%' } });
+    ScrollTrigger.refresh();
+  });
+  abrir(document.querySelector('.bienvenida figure'), { trigger: '.bienvenida', start: 'top 65%' });
+
+  // lo que vas a encontrar
+  subir('.encontrar h2 .mascara > span', { trigger: '.encontrar', start: 'top 75%' });
+  gsap.from('.encontrar .cabeza p', { opacity: 0, y: 20, duration: 1.2, scrollTrigger: { trigger: '.encontrar', start: 'top 70%' } });
+  document.querySelectorAll('.pieza').forEach(p => {
+    const st = { trigger: p, start: 'top 82%' };
+    abrir(p.querySelector('figure'), st);
+    gsap.from(p.querySelectorAll('h3, p'), { opacity: 0, y: 24, duration: 1.2, stagger: .1, delay: .5, ease: 'power3.out', scrollTrigger: st });
+    gsap.fromTo(p.querySelector('img'), { yPercent: -5 }, { yPercent: 5, ease: 'none', scrollTrigger: { trigger: p, start: 'top bottom', end: 'bottom top', scrub: true } });
+  });
+
+  // adoración
+  const stEnoc = { trigger: '.enoc', start: 'top 68%' };
+  abrir(document.querySelector('.enoc figure'), stEnoc);
+  subir('.enoc h2 .mascara > span', stEnoc, { delay: .35 });
+  gsap.from('.enoc .rol, .enoc p, .enoc .boton', { opacity: 0, y: 24, duration: 1.2, stagger: .12, delay: .6, ease: 'power3.out', scrollTrigger: stEnoc });
+  gsap.from('.lista li', { opacity: 0, x: -16, duration: 1, stagger: .1, delay: .8, ease: 'power3.out', scrollTrigger: stEnoc });
+  gsap.fromTo('.lista li', { '--l': 0 }, { '--l': 1, duration: 1.4, stagger: .1, delay: .7, ease: expo, scrollTrigger: stEnoc });
+  gsap.to('.tira .riel', { x: () => -(document.querySelector('.tira .riel').scrollWidth - innerWidth * .9), ease: 'none', scrollTrigger: { trigger: '.tira', start: 'top bottom', end: 'bottom top', scrub: true, invalidateOnRefresh: true } });
+  subir('.versiculo .mascara > span', { trigger: '.versiculo', start: 'top 80%' });
+  gsap.from('.versiculo cite', { opacity: 0, duration: 1.2, delay: .6, scrollTrigger: { trigger: '.versiculo', start: 'top 80%' } });
+
+  // horarios: las líneas se dibujan
+  subir('.horarios h2 .mascara > span', { trigger: '.horarios', start: 'top 72%' });
+  gsap.from('.horarios .nota', { opacity: 0, y: 20, duration: 1.2, delay: .4, scrollTrigger: { trigger: '.horarios', start: 'top 72%' } });
+  gsap.fromTo('.fila', { '--l': 0 }, { '--l': 1, duration: 1.6, stagger: .15, ease: expo, scrollTrigger: { trigger: '.der', start: 'top 80%' } });
+  gsap.utils.toArray('.fila').forEach((f, i) => gsap.from(f.children, { opacity: 0, y: 26, duration: 1.2, stagger: .06, delay: i * .12, ease: 'power3.out', scrollTrigger: { trigger: '.der', start: 'top 78%' } }));
+  gsap.from('.llegar > *', { opacity: 0, y: 18, duration: 1, stagger: .08, scrollTrigger: { trigger: '.llegar', start: 'top 92%' } });
+}
+setTimeout(() => { if (!window.gsap) sinAnimar(); }, 3000);
+</script>
+</body>
+</html>
