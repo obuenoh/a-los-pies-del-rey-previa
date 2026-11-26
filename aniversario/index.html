@@ -14,7 +14,8 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1 0.2 34 32'%3E%3Crect x='-1' y='0.2' width='34' height='32' rx='7' fill='%23120B07'/%3E%3Cpath d='M0,22.6 L10,12.75 L15.1,17.9 M5.75,17 L10,14.95 L15.1,17.9 M11.25,14 L15.5,9.75 L23.6,17.9 M11.1,13.85 L15.5,12.6 L20.2,14.45 M10.4,22.6 L16.8,16.2 L23.2,22.6 M5.3,22.6 L10.7,17.2 L13.25,19.75 M21.05,20.45 L25.4,16.1 L31.9,22.6' fill='none' stroke='%23ECC198' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="modulepreload" href="js/cruz28.js">
+<link rel="modulepreload" href="js/biblia28.js">
+<link rel="modulepreload" href="js/lineas28.js">
 <link rel="preload" as="image" href="img/rollos-28.webp" type="image/webp">
 <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anima')</script>
 <style>
@@ -86,18 +87,32 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .visual{position:relative;justify-self:center;width:min(100%,520px)}
 .visual img{position:relative;width:100%;max-height:70svh;object-fit:contain}
 .lienzo{display:none;position:relative;width:min(100%,calc(80svh * .77));aspect-ratio:1000/1300;margin-inline:auto}
-.con-cruz .lienzo{display:block}
-.con-cruz .respaldo{display:none}
-/* La cruz y las 28 hojas (escenario de 1000 × 1300 escalado por JS) */
-.escena28{position:absolute;left:0;top:0;width:1000px;height:1300px;transform-origin:0 0;perspective:1400px;perspective-origin:500px 221px}
-.escena28 > *{position:absolute}
-.halo28{left:30px;top:-249px;width:940px;height:940px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,226,190,.4),rgba(236,160,90,.14) 50%,transparent);transform:translateZ(-400px);z-index:4600}
-.cruz28{inset:0;transform:translateZ(-260px);z-index:4740}
-.cruz28 i{position:absolute;background:#FFF6EA;border-radius:3px;box-shadow:0 0 6px #fff,0 0 22px rgba(255,236,214,.95),0 0 60px rgba(255,214,170,.7),0 0 150px rgba(236,193,152,.45)}
-.cruz28 .v{left:489px;top:40px;width:22px;height:760px}
-.cruz28 .h{left:250px;top:210px;width:500px;height:22px}
-.hoja28{left:0;top:0;width:120px;height:160px;border-radius:2px;background:linear-gradient(155deg,#EBCBA6,#C79C70 60%,#A97E55);box-shadow:inset 0 0 0 1px rgba(255,236,214,.35),0 10px 30px rgba(0,0,0,.35);opacity:0}
-.tira28{background-repeat:no-repeat;opacity:0;will-change:transform}
+.con-escena .lienzo{display:block}
+.con-escena .respaldo{display:none}
+/* Hechos 28: la Biblia abierta y las líneas que dibujan el 28 (SVG de 1000 × 1300) */
+.escena-biblia{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.escena-biblia .libro path:not(.b-pagina){fill:none}
+.escena-biblia .libro path{stroke:#E9C6A0;stroke-width:var(--libro);stroke-linecap:round;stroke-linejoin:round}
+.b-pagina{stroke-opacity:.9}
+.b-canto{stroke-opacity:.42}
+.b-tapa{stroke-opacity:.3}
+.b-lomo{stroke-opacity:.45}
+.escena-biblia .b-texto path{stroke-opacity:.26;stroke-dasharray:22 5 14 5 30 5 9 5 18 5}
+.b-cabecera text{font:600 13px var(--font);letter-spacing:4px;fill:#E9C6A0;fill-opacity:.7}
+.b-capitulo{font:500 56px var(--font);letter-spacing:-1px;fill:#ECC198}
+.b-hoja{fill:#3A2718;stroke:#F1D1AE;stroke-width:var(--libro);opacity:0}
+.foto28{opacity:0}
+.l-trazo,.l-brillo{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.l-trazo{stroke:#F8E0C2;stroke-width:var(--fino)}
+.l-brillo{stroke:#F3C793;stroke-width:var(--halo)}
+.animada .b-tapa,.animada .b-canto,.animada .b-pagina,.animada .b-lomo{stroke-dasharray:1;animation:traza 1.8s var(--ease) both}
+.animada .b-pagina{animation-delay:.15s}
+.animada .b-lomo{animation-delay:.45s}
+.animada .b-canto{animation-delay:.55s}
+.animada .b-tapa{animation-delay:.7s}
+.animada .b-texto,.animada .b-cabecera,.animada .b-capitulo{animation:aparece 1.4s .9s both}
+@keyframes traza{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes aparece{from{opacity:0}}
 
 /* Entrada de la portada */
 .js .entra{animation:entra 1s var(--ease) both;animation-delay:var(--d,0s)}
@@ -287,7 +302,7 @@ form{display:grid;gap:20px}
         </div>
       </div>
       <div class="visual entra-v">
-        <div class="lienzo" id="lienzo28" role="img" aria-label="Una cruz de luz. Al bajar, 28 hojas de papel pasan por ella y forman a sus pies el 28 de la campaña APR 28"></div>
+        <div class="lienzo" id="lienzo28" role="img" aria-label="Una Biblia abierta en Hechos 28. Al bajar, de sus páginas salen las líneas que dibujan el 28 de la campaña APR 28"></div>
         <img class="respaldo" src="img/rollos-28.webp" width="1100" height="1261" alt="El número 28 formado con rollos de papel kraft, la imagen de la campaña APR 28">
       </div>
     </div>
@@ -436,11 +451,11 @@ form{display:grid;gap:20px}
 <a class="wa vidrio" href="https://wa.me/34676330274" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="i" aria-hidden="true"><use href="#charla"/></svg><span>WhatsApp</span></a>
 
 <script type="module">
-/* La cruz y las 28 hojas. Si algo falla, se queda la imagen del 28 y la portada vuelve a su altura normal. */
-import { cruz28 } from './js/cruz28.js';
+/* Hechos 28: la Biblia y las líneas que dibujan el 28. Si algo falla, se queda la imagen y la portada vuelve a su altura normal. */
+import { biblia28 } from './js/biblia28.js';
 try {
-  cruz28(document.getElementById('lienzo28'), { imagen: 'img/rollos-28.webp', quieto: !document.documentElement.classList.contains('anima') });
-  document.querySelector('.visual').classList.add('con-cruz');
+  biblia28(document.getElementById('lienzo28'), { imagen: 'img/rollos-28.webp', quieto: !document.documentElement.classList.contains('anima') });
+  document.querySelector('.visual').classList.add('con-escena');
 } catch (e) { document.documentElement.classList.remove('anima'); }
 </script>
 <script>
