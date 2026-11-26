@@ -132,14 +132,52 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .chip{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:500;background:rgba(236,193,152,.14);color:var(--luz)}
 .act .btn{min-height:44px;padding:0 18px;font-size:14px}
 
-/* Lunes y martes */
-.sigue{margin-top:20px;border-radius:var(--r-xl);padding:clamp(22px,3vw,32px);display:grid;grid-template-columns:1fr 1.6fr auto;gap:24px;align-items:center}
-.sigue h3{font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
-.sigue ul{list-style:none;display:grid;gap:10px}
-.sigue li{display:grid;grid-template-columns:92px 70px 1fr;gap:12px;align-items:baseline;font-size:15px}
-.sigue li b{font-weight:600}
-.sigue li span{color:var(--tx3);font-variant-numeric:tabular-nums}
-.sigue li em{font-style:normal;color:var(--tx2)}
+
+/* ── Ritmo de la página: hojas claras (papel de Biblia) y oscuras (cuero) que suben una sobre otra ── */
+.hoja{position:relative;border-radius:36px 36px 0 0;margin-top:-36px}
+.oscura{background:radial-gradient(80% 60% at 85% 0%,#2B180C,#140C07 62%)}
+.claro{--tx:#1F160F;--tx2:rgba(31,22,15,.74);--tx3:rgba(31,22,15,.58);--linea:rgba(31,22,15,.13);--campo:#FBF7F1;--luz:#9A6A2A;
+  background:#F4EDE2;color:var(--tx)}
+.claro::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.55;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E")}
+.claro > *{position:relative}
+.claro .vidrio{background:#FFFFFF;border:1px solid rgba(31,22,15,.08);box-shadow:0 24px 50px -32px rgba(70,40,15,.38);-webkit-backdrop-filter:none;backdrop-filter:none}
+.claro .vidrio::before{display:none}
+.claro .btn-p{background:#1F160F;color:#F6EEE5;box-shadow:0 12px 28px -14px rgba(31,22,15,.55)}
+.claro .btn-p:hover{background:#3A2718}
+.claro .btn-s{border-color:rgba(31,22,15,.2);background:transparent;color:var(--tx)}
+.claro .btn-s:hover{background:rgba(31,22,15,.05);border-color:rgba(31,22,15,.3)}
+.claro .chip{background:rgba(185,138,62,.16);color:#7A531B}
+.claro .dia:hover{background:rgba(31,22,15,.04)}
+.claro .dia[aria-selected="true"]{background:#F4EDE2;border-color:rgba(31,22,15,.08);box-shadow:none}
+.claro .dia[aria-selected="true"] .num,.claro .dia[aria-selected="true"] .flecha{color:#9A6A2A}
+.claro .act{background:#FBF7F1;border-color:rgba(31,22,15,.07)}
+.claro .campo input{background:var(--campo);border-color:rgba(31,22,15,.16);color:var(--tx)}
+.claro .campo input::placeholder{color:rgba(31,22,15,.38)}
+.claro .campo input:focus{border-color:#B98A3E;background:#fff;box-shadow:0 0 0 4px rgba(185,138,62,.18)}
+.claro .opcion{background:var(--campo)}
+.claro .opcion:hover{background:#fff}
+.claro .opcion:has(input:checked){border-color:#B98A3E;background:rgba(185,138,62,.1)}
+.claro .check{border-color:rgba(31,22,15,.3)}
+.claro .opcion input:checked ~ .check,.claro .acepto input:checked ~ .check{background:#1F160F;border-color:#1F160F}
+.claro .check svg{stroke:#F6EEE5}
+.claro .error{color:#A8431A}
+.claro .nota .i{color:#B98A3E}
+.claro .hecho .ok{background:#1F160F;color:#F6EEE5}
+.claro :focus-visible{outline-color:#9A6A2A}
+
+/* Lunes y martes: foto cálida de la alabanza */
+.sigue2{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,6vw,88px);align-items:center}
+.foto-sigue{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(0,0,0,.75)}
+.foto-sigue img{width:100%;height:100%;object-fit:cover}
+.sigue2 h2{font-size:clamp(34px,4.2vw,58px);line-height:1.05;font-weight:500;letter-spacing:-.035em}
+.sigue-lista{list-style:none;margin:30px 0 32px}
+.sigue-lista li{display:grid;grid-template-columns:100px 78px 1fr;gap:2px 16px;padding:18px 0;border-top:1px solid var(--linea);align-items:baseline}
+.sigue-lista li:last-child{border-bottom:1px solid var(--linea)}
+.sigue-lista .dia-c{font-weight:600}
+.sigue-lista .hora-c{color:var(--luz);font-variant-numeric:tabular-nums}
+.sigue-lista b{font-weight:600;font-size:18px;letter-spacing:-.01em}
+.sigue-lista small{grid-column:3;color:var(--tx3);font-size:14.5px}
+.pie{background:#140C07}
 
 /* Inscripción */
 .insc{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,72px);align-items:start}
@@ -230,9 +268,12 @@ form{display:grid;gap:20px}
   .dia small{font-size:12px}
   .act{grid-template-columns:1fr;gap:12px;padding:18px}
   .act .btn{justify-self:start}
-  .sigue{grid-template-columns:1fr}
-  .sigue li{grid-template-columns:80px 60px 1fr}
   .insc{grid-template-columns:1fr}
+  .sigue2{grid-template-columns:1fr}
+  .foto-sigue{aspect-ratio:16/11}
+  .sigue-lista li{grid-template-columns:1fr auto}
+  .sigue-lista b,.sigue-lista small{grid-column:1/-1}
+  .hoja{border-radius:26px 26px 0 0;margin-top:-26px}
   .llegar{grid-template-columns:1fr}
   .llegar .txt{padding:6px 10px 14px}
 }
@@ -240,8 +281,6 @@ form{display:grid;gap:20px}
   .marca span{font-size:14px}
   .fila,.opciones{grid-template-columns:1fr}
   .ctas .btn{flex:1}
-  .sigue li{grid-template-columns:1fr auto;row-gap:0}
-  .sigue li em{grid-column:1/-1}
   .wa{padding:14px}
   .wa span{display:none}
     }
@@ -293,7 +332,7 @@ form{display:grid;gap:20px}
     </div>
   </section>
 
-  <section class="seccion" id="programa" aria-labelledby="t-programa">
+  <section class="seccion claro hoja" id="programa" aria-labelledby="t-programa" style="z-index:3">
     <div class="wrap">
       <div class="cab revela">
         <h2 id="t-programa">El programa, <span class="luz">día a día</span></h2>
@@ -346,18 +385,24 @@ form{display:grid;gap:20px}
         </div>
       </div>
 
-      <div class="sigue vidrio revela">
-        <h3>El aniversario sigue el lunes y el martes</h3>
-        <ul>
-          <li><b>Lunes 7</b><span>20:00h</span><em>Noche Juvenil, con Itiel Arroyo y Enoc Parra</em></li>
-          <li><b>Martes 8</b><span>11:00h</span><em>3ª Reunión de Aniversario, con Itiel Arroyo</em></li>
+    </div>
+  </section>
+
+  <section class="seccion oscura hoja" aria-labelledby="t-sigue" style="z-index:4">
+    <div class="wrap sigue2">
+      <figure class="foto-sigue revela"><img src="img/manos-alzadas.jpg" width="720" height="900" loading="lazy" alt="Personas de espaldas, con las manos alzadas, durante la alabanza en A los Pies del Rey"></figure>
+      <div class="revela">
+        <h2 id="t-sigue">El aniversario sigue <span class="luz">el lunes y el martes</span></h2>
+        <ul class="sigue-lista">
+          <li><span class="dia-c">Lunes 7</span><span class="hora-c">20:00h</span><b>Noche Juvenil</b><small>Con Itiel Arroyo y Enoc Parra</small></li>
+          <li><span class="dia-c">Martes 8</span><span class="hora-c">11:00h</span><b>3ª Reunión de Aniversario</b><small>Con Itiel Arroyo</small></li>
         </ul>
-        <a class="btn btn-s" id="enlace-lunes-martes" href="https://www.instagram.com/alospiesdelrey_murcia/" target="_blank" rel="noopener">Ver lunes y martes <svg class="i" aria-hidden="true"><use href="#externo"/></svg></a>
+        <a class="btn btn-p" id="enlace-lunes-martes" href="https://www.instagram.com/alospiesdelrey_murcia/" target="_blank" rel="noopener">Ver lunes y martes <svg class="i" aria-hidden="true"><use href="#externo"/></svg></a>
       </div>
     </div>
   </section>
 
-  <section class="seccion" id="inscripcion" aria-labelledby="t-insc">
+  <section class="seccion claro hoja" id="inscripcion" aria-labelledby="t-insc" style="z-index:5">
     <div class="wrap insc">
       <div class="insc-t revela">
         <h2 id="t-insc">Apúntate en <span class="luz">un minuto</span></h2>
@@ -408,10 +453,10 @@ form{display:grid;gap:20px}
     </div>
   </section>
 
-  <section class="seccion" id="llegar" aria-labelledby="t-llegar" style="padding-top:0">
+  <section class="seccion oscura hoja" id="llegar" aria-labelledby="t-llegar" style="z-index:6">
     <div class="wrap">
       <div class="llegar vidrio revela">
-        <img src="img/auditorio.jpg" width="1080" height="1350" loading="lazy" alt="El templo de A los Pies del Rey durante una reunión">
+        <img src="img/templo-duotono.jpg" width="1080" height="1350" loading="lazy" alt="El templo de A los Pies del Rey durante una reunión">
         <div class="txt">
           <h2 id="t-llegar">Cómo llegar</h2>
           <address>Avenida de la Libertad, 166<br>30007 Casillas, Murcia</address>
