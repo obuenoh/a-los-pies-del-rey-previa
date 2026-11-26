@@ -14,7 +14,8 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1 0.2 34 32'%3E%3Crect x='-1' y='0.2' width='34' height='32' rx='7' fill='%23120B07'/%3E%3Cpath d='M0,22.6 L10,12.75 L15.1,17.9 M5.75,17 L10,14.95 L15.1,17.9 M11.25,14 L15.5,9.75 L23.6,17.9 M11.1,13.85 L15.5,12.6 L20.2,14.45 M10.4,22.6 L16.8,16.2 L23.2,22.6 M5.3,22.6 L10.7,17.2 L13.25,19.75 M21.05,20.45 L25.4,16.1 L31.9,22.6' fill='none' stroke='%23ECC198' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/rollos-28.webp" type="image/webp">
+<link rel="modulepreload" href="js/papel28.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{
@@ -83,14 +84,10 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .visual{position:relative;justify-self:center;width:min(100%,520px)}
 .visual .halo{position:absolute;inset:8% 4% 18%;border-radius:50%;background:radial-gradient(closest-side,rgba(236,193,152,.32),rgba(174,102,43,.16) 55%,transparent);filter:blur(10px)}
 .visual img{position:relative;width:100%;max-height:70svh;object-fit:contain}
-.ficha{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px 12px 12px;border-radius:18px;font-size:14px;line-height:1.3;animation:sube 7s ease-in-out infinite alternate}
-.ficha.vidrio{background:linear-gradient(140deg,rgba(26,16,10,.82),rgba(26,16,10,.62))}
-.ficha .ico{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:rgba(236,193,152,.16);color:var(--luz)}
-.ficha b{display:block;font-weight:600}
-.ficha small{display:block;color:var(--tx2);font-size:13px}
-.ficha.f1{left:-6%;top:22%}
-.ficha.f2{right:-4%;bottom:18%;animation-delay:-3.5s}
-@keyframes sube{to{transform:translateY(-10px)}}
+.lienzo{display:none;position:relative;width:100%;aspect-ratio:26/30;max-height:72svh}
+.lienzo canvas{display:block;width:100%!important;height:100%!important}
+.con-3d .lienzo{display:block}
+.con-3d .respaldo{display:none}
 
 /* Entrada de la portada */
 .js .entra{animation:entra 1s var(--ease) both;animation-delay:var(--d,0s)}
@@ -211,12 +208,8 @@ form{display:grid;gap:20px}
   .hero h1{max-width:13ch}
   .visual{width:min(78vw,380px)}
   .visual img{max-height:46svh}
-  .ficha{padding:10px 12px 10px 10px;font-size:13px}
-  .ficha .ico{width:32px;height:32px;border-radius:10px}
-  .ficha small{font-size:12px}
-  .ficha.f1{left:-12%;top:14%}
-  .ficha.f2{right:-12%;bottom:14%}
-  .programa{grid-template-columns:1fr}
+  .lienzo{max-height:50svh}
+            .programa{grid-template-columns:1fr}
   .dias{grid-template-columns:repeat(3,1fr);padding:6px;border-radius:20px}
   .dia{flex-direction:column;align-items:flex-start;gap:2px;padding:12px 12px;white-space:nowrap}
   .dia .num,.dia .flecha{display:none}
@@ -238,13 +231,10 @@ form{display:grid;gap:20px}
   .sigue li em{grid-column:1/-1}
   .wa{padding:14px}
   .wa span{display:none}
-  .ficha.f1{left:-8%}
-  .ficha.f2{right:-8%}
-}
+    }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .orbe,.ficha{animation:none}
-  .js .entra,.js .entra-v{animation:none}
+  .orbe,  .js .entra,.js .entra-v{animation:none}
   .js .revela{opacity:1;transform:none;transition:none}
 }
 </style>
@@ -284,9 +274,8 @@ form{display:grid;gap:20px}
       </div>
       <div class="visual entra-v">
         <div class="halo"></div>
-        <img src="img/rollos-28.webp" width="1100" height="1261" alt="El número 28 formado con rollos de papel kraft, la imagen de la campaña APR 28">
-        <div class="ficha vidrio f1"><span class="ico"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span><span><b>Del 4 al 6 de diciembre</b><small>Viernes, sábado y domingo</small></span></div>
-        <div class="ficha vidrio f2"><span class="ico"><svg class="i" aria-hidden="true"><use href="#pin"/></svg></span><span><b>Casillas, Murcia</b><small>Avenida de la Libertad, 166</small></span></div>
+        <div class="lienzo" id="lienzo28" role="img" aria-label="El número 28 formado con hojas de papel kraft que se levantan y se enrollan"></div>
+        <img class="respaldo" src="img/rollos-28.webp" width="1100" height="1261" alt="El número 28 formado con rollos de papel kraft, la imagen de la campaña APR 28">
       </div>
     </div>
   </section>
@@ -432,6 +421,18 @@ form{display:grid;gap:20px}
 
 <a class="wa vidrio" href="https://wa.me/34676330274" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="i" aria-hidden="true"><use href="#charla"/></svg><span>WhatsApp</span></a>
 
+<script type="module">
+/* El 28 en 3D. Si el navegador no tiene WebGL o la librería no carga, se queda la imagen. */
+import { papel28 } from './js/papel28.js';
+const visual = document.querySelector('.visual');
+const prueba = document.createElement('canvas');
+if (prueba.getContext('webgl2') || prueba.getContext('webgl')) {
+  try {
+    papel28(document.getElementById('lienzo28'), { quieto: matchMedia('(prefers-reduced-motion: reduce)').matches });
+    visual.classList.add('con-3d');
+  } catch (e) { visual.classList.remove('con-3d'); }
+}
+</script>
 <script>
 /* Dirección del Apps Script que guarda las inscripciones en una hoja de Google.
    Mientras esté vacía, el formulario funciona en modo prueba y no envía nada. */
